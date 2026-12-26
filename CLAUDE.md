@@ -98,7 +98,7 @@ The site uses the Hugo Theme Stack with some customizations:
 
 ## Hugo Version
 
-The site is built using Hugo version 0.124.0 or later.
+The site is built with Hugo 0.173.1 (pinned in `.github/workflows/hugo.yml`), Dart Sass, and Hugo Theme Stack v4.0.4. See README.md for local setup.
 
 ## Notes for Development
 
