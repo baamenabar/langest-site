@@ -20,8 +20,8 @@ hasCJKLanguage: false
 # NO era una clave de Hugo (se ignoraba) y se elimina.
 languages:
     es:
-        languageName: Español
-        languageCode: es-ES
+        label: Español
+        locale: es-ES
         title: Universo de Langest
         weight: 1
         params:
@@ -56,8 +56,8 @@ languages:
                   url: /mechanics/
                   weight: 30
     en:
-        languageName: English
-        languageCode: en-US
+        label: English
+        locale: en-US
         title: Langest Campaign Setting
         weight: 2
         params:
@@ -127,10 +127,7 @@ params:
     sidebar:
         emoji: ❄️
         subtitle: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-        avatar:
-            enabled: true
-            local: true
-            src: img/winter-tree.jpg
+        avatar: img/winter-tree.jpg
 
     article:
         math: false
@@ -177,7 +174,7 @@ params:
         default: auto
 
     imageProcessing:
-        cover:
+        thumbnail:
             enabled: true
         content:
             enabled: true
