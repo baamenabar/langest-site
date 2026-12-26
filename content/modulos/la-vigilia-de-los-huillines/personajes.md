@@ -1,0 +1,54 @@
+---
+title: "Personajes de la Vigilia"
+description: "Nicolau el ovispo, Guifré el prófugo, la Vieja Kaja, Tintín y Los Tres — con ranuras para enchufarlos a cualquier campaña."
+date: "2026-12-26"
+modulo: la-vigilia-de-los-huillines
+categories: [aventura]
+tags: [huillines, npcs, personajes]
+---
+
+# Personajes de la Vigilia
+
+## Nicolau, el pastor y ovispo
+
+Viejo, ancho, barba blanca teñida de humo, y el **chaleco rojo con corderos blancos tejidos** que le bordaron las abuelas. Cada invierno recorre en trineo las otras caletas Huillines llevando regalos — galletas, lana, herramientas, cartas — y vuelve a casa justo para la Vigilia. Por los fiordos, donde hay niño que espera un regalo, hay un rumor de **Nicolau** que no distingue entre caletas ni especies. *(Los jugadores lo reconocerán por el chaleco. Los personajes, por el báculo.)*
+
+Lleva el **báculo episcopal del ovispo original**: un bastón de pastor con la cabeza de madera oscura — un pez que muerde su propia cola — gastado por diecisiete siglos de manos. Es la reliquia mayor de la caleta y no sale de su alcoba… salvo para la misa.
+
+- **Quiere:** que la noche salga redonda; que su muchacho vuelva a casa de verdad.
+- **Su escena clave:** recibe a Guifré con los brazos abiertos mientras el resto del pueblo lo recibe con hombro frío. Ese contraste ES la tesis de la noche.
+- **Voz:** lenta, cálida, con chispa de pastor que ha oído todas las excusas del mar.
+
+## Guifré, el chamán de las tormentas — el prófugo
+
+Viejo ya, mojado hasta el alma, abrigo de pieles mal remendado y una caja de regalos atada con cuerda de barco. **El pueblo desconfía de él**: criado por Nicolau en la casa del pastor, pero los problemas lo siguen como las gaviotas siguen a los botes — tormentas que llegan cuando él zarpa, rescates que terminan en deudas, años enteros fuera. Esta vez vuelve **particularmente cansado y agobiado por lo que ha sido su último año**, y trae **regalos para ser bien recibido**: cuchillos buenos, azúcar, un acordeón de hueso, juguetes de latón — y **algo más** que él no sabe que trae *(ver la aventura: el regalo que canta)*.
+
+**Es el único vivo además del ovispo que conoce el tercer verso completo.** Eso lo hace la llave emocional del clímax, gústele o no al pueblo.
+
+### La ranura del prófugo — tres variantes
+
+- **Variante genérica (cualquier campaña):** Guifré sirvió — por hambre, por deuda o por miedo — al poder que hoy amenaza tu campaña, y se fue cuando entendió lo que servía. Vuelve agotado, cargado de culpa y de regalos. Su "algo más" es un trofeo/desierto de esa línea que resuena con lo que tu campaña tiene sellado.
+- **Cable de campaña: La Amenaza de la Medusa** — Guifré es **el Chamán de las Tormas** de *La Víbora de Hielo* (el cántico que materializó los dos Alips sobre la cubierta de *El Musgo*). Entre sus regalos viene **la Punta del Cazador**, la cabeza de arpón rúnico que casi atravesó a Löwe en forma de dragón: metal forjado junto a la puerta del sur, y por eso canta. *(Sin el cable: es solo "una punta de arpón rúnico demasiado fina para ser de estos mares".)*
+- **Nota:** Guifré no pelea en este módulo. Si la mesa lo fuerza, usa una ficha de lanzador de tormentas a escala de tu campaña, pero piensa "hombre rendido, no jefe final". Su pelea es con su propia vuelta a casa.
+
+### El dial de reconocimiento *(elige antes de jugar)*
+
+- **Apagado (one-shot independiente):** ni él conoce a los héroes ni ellos a él. Máximo aislamiento del módulo.
+- **Un lado (recomendado con cable):** él SABE quiénes son — se queda mirándolos un latido demasiado largo cuando los presentan como invitados de honor — y no lo dice. Ellos no lo tienen identificado (salvo Percepción/Insight altísima, o si escuchan de nuevo su cántico). Tensión de un solo filo.
+- **Mutuo:** ambos lados lo saben y todos disimulan. La Nochebuena como mesa de negociación silenciosa: qué haces con el prófugo —delatarlo, confrontarlo en privado, o cantar la Vigilia igual— cuando los dos lados lo saben.
+
+## La Vieja Kaja
+
+Matriarca del muelle: teje, manda y no sonríe. La que más desconfía de Guifré y la que más respeta a Nicolau. Al final, si la noche sale bien, **es Kaja quien le sostiene la linterna a Guifré** — y ese gesto vale más que un discurso.
+
+## Tintín
+
+Un cachorro Huilline que se enamora de la cosa más rara que haya entrado a la caleta *(en la campaña Medusa: Nygel y sus remos de hierro; genérico: el PJ más extraño de la mesa)* y no se despega. Rema con dos palitos todo el día. Bit de comedia con corazón.
+
+## Los Tres
+
+No son de la caleta: cada Vigilia llegan **visitantes de tres caletas hermanas**, **Melchor, Gaspar y Baltasar**, jugando a los reyes que vinieron a ver al Niño. Traen por el circuito: **mirra para los curanderos y sanadores, oro para los jefes de familia e incienso para las iglesias** — y el correo y las noticias de las otras caletas.
+
+## Las familias refugiadas
+
+Llegaron esta estación huyendo de "la herida del sur" *(ranura: en tu campaña, de TU catástrofe en curso)*. Inquietas, agradecidas, con rumores frescos — el canal natural para meter la amenaza de tu campaña en la fiesta sin romper el tono.
