@@ -1,5 +1,5 @@
 ---
-title: "La aventura: la Wiehnacht"
+title: "La aventura: la nit de Nadal"
 description: "El plan completo del one-shot en una sesión: la bienvenida, el rescate de los cachorros, la misa, el villancico como desafío y los finales."
 date: "2026-12-26"
 modulo: la-vigilia-de-los-huillines
@@ -7,7 +7,7 @@ categories: [aventura]
 tags: [huillines, plan-de-sesion, one-shot, navidad]
 ---
 
-# La aventura: la Wiehnacht
+# La aventura: la nit de Nadal
 
 *Una sesión de una noche (~4 horas). Festivo y acogedor, con un encuentro intermedio ligero y un clímax que no se gana con espadas: se canta bien y a tiempo.*
 
@@ -32,6 +32,8 @@ tags: [huillines, plan-de-sesion, one-shot, navidad]
 
 **La llegada (20 min).** El barco de los héroes entra a la caleta al atardecer. Huele a resina, pescado ahumado y una cosa más: **pan dulce**. Los Huillines los reciben como invitados de honor — niños en el muelle, chaleco de honor, navegación de estrove. **Pero hay un bote apartado**: el de Guifré, que llega casi al mismo tiempo por el otro costado. La bienvenida a él es un silencio con ojos. Solo **Nicolau** baja a abrazarlo. Que la mesa vea las dos bienvenidas la una junto a la otra: esa es la tesis de la noche.
 
+Y no es solo silencio: en la cena, varios adultos **lo confrontan de frente** — *«¿A quién sirves ahora, Guifré?»* — el trabajo poco digno, los años fuera, el señor al que le vende sus tormentas. Los del muelle distinguen fino: **comerciar es otra cosa** (se vende el pescado a quien sea); **servir** a un señor que no es Dios, esa es la falta. Guifré no se defiende con excusas: sostiene que el poder es su oficio y que nadie en estos fiordos regala tormentas. Y mientras discuten, **las crías lo rodean** — el señor de las tormentas repartió juguetes de latón al llegar, y los menores lo miran como se mira a un rey. Nicolau los ve: ahí está el miedo de verdad del viejo ovispo. No lo que Guifré hizo — **lo que los niños están aprendiendo a admirar**.
+
 **La caleta y la primera cena (25 min).** Tour rápido: la playa del pesebre (la barca bocabajo), la **Carta Vieja** en su urna de cera, los talleres de lana, el horno de las galletas, la atalaya. NPCs de color en pantalla: [la Vieja Kaja](/modulos/la-vigilia-de-los-huillines/personajes/), **Los Tres** —los reyes del circuito, recién llegados—, **Tintín** y las **familias refugiadas** con rumores frescos.
 
 Y en la cena, la etiqueta: alguien traza **el arco del saludo del pez** frente a cada PJ. Quien lo completa —por fe, instinto o buena suerte— es recibido "de los nuestros" esa noche.
@@ -40,7 +42,7 @@ Y en la cena, la etiqueta: alguien traza **el arco del saludo del pez** frente a
 
 Al anochecer, gritos en la **marisquera inundada**: **dos cachorros de Grampus** quedaron atrapados cuando la marea subió (la madre los metió ahí para que estuvieran calientes, y el hielo cerró la boca del túnel). La **madre ronda la grieta**, agitada — más de lo que ningún Huilline recuerda. El pueblo no puede cantarle: el villancico solo funciona completo, en la Vigilia, desde los tres lugares. Los héroes tienen una hora de marea antes de que la bodega se llene.
 
-- **El rescate:** inmersión en agua oscura (los Huillines prestan arpones-lámpara), agujeros de foca como respiraderos, y la boca del túnel de hielo que hay que abrir — momento de lujo para el PJ de fuerza (palancas, remos, hombro). **El ranger/hablador de bestias** calma a la madre desde la grieta (movimientos lentos, sin contacto visual directo). **El no-respirador/no-cansable** (constructo, muerto-vivo, semiaquático) es el que baja mejor — y los cachorros lo adoptan de inmediato. **El lanzador de fuego/rugidos**: ojo — su herramienta es **la equivocada** aquí: el humo y el estruendo espantan a las crías y encienden a la madre. Si la usa, la mesa aprende en vivo la doctrina Huilline: *la fuerza dobla el problema*. **El sensitivo** siente algo al tocar el hielo: frío — pero uno *inteligente*, con sueño encima.
+- **El rescate:** inmersión en agua oscura (los Huillines prestan arpones-lámpara), agujeros de foca como respiraderos, y la boca del túnel de hielo que hay que abrir — momento de lujo para el PJ de fuerza (palancas, hombro). **El ranger/hablador de bestias** calma a la madre desde la grieta (movimientos lentos, sin contacto visual directo). **El no-respirador/no-cansable** (constructo, muerto-vivo, semiaquático) es el que baja mejor — y los cachorros lo adoptan de inmediato. **El lanzador de fuego/rugidos**: ojo — su herramienta es **la equivocada** aquí: el humo y el estruendo espantan a las crías y encienden a la madre. Si la usa, la mesa aprende en vivo la doctrina Huilline: *la fuerza dobla el problema*. **El sensitivo** siente algo al tocar el hielo: frío — pero uno *inteligente*, con sueño encima. *(En la mesa del León: Aumelle calma a la madre, Sardan baja y sale con dos crías colgadas del cuello, y el hielo del túnel espera el hombro silencioso de Nygel.)*
 - **Si va mal (combate ligero):** la madre golpea el hielo — usa el bloque de [La madre Grampus](/modulos/la-vigilia-de-los-huillines/petarskala/). No persigue a los héroes al mar abierto: pelea **para llegar a sus crías**. Termina cuando las crías salen, punto.
 - **Recompensa social:** la caleta entera lo ve. Kaja no sonríe pero entrega lana "para el muñeco de nieve y su familia". Y la madre, al llevarse a sus cachorros, **los mira a cada uno un segundo** — y a Guifré dos. *(Siembra del clímax: la Bestia no es el monstruo de la noche; es una vecina estresada.)*
 
@@ -48,18 +50,19 @@ Al anochecer, gritos en la **marisquera inundada**: **dos cachorros de Grampus**
 
 De vuelta, el pueblo prepara el canasto de la Vigilia y los héroes ayudan — **2–3 mini-escenas a elección de la mesa** (cada una es roleo puro con un toque mecánico y suma **+1 a la tirada grupal de la noche**):
 
-- **La lana:** rematar los chalecos de regalo — el regalo de chaleco es una adopción *(recompensa — ver el cierre)*.
+- **La lana:** rematar los chalecos de regalo — el regalo de chaleco es una adopción *(recompensa — ver el cierre)*. Roleo natural para **el ovejero de la mesa** — en la del León, Nygel, que entiende la lana mejor que nadie en estos fiordos.
+- **El pesebre:** tallar la figura del pescador de este año — y el encargo tiene intención: a **el PJ hecho de otra madera** (constructo, muerto-vivo, forastero raro) le dan **madera y navaja**. Nadie en la caleta puede labrar la piedra — Dios las labra — pero la madera es material de manos ajenas. El pueblo quiere ver qué hace el hecho-de-piedra cuando le dan madera.
 - **El ensayo:** las respuestas de la misa con Nicolau — escena entera para el PJ sacerdotal/devoto de la mesa.
-- **El trineo:** arrear los corderos prestados para el pesebre — comedia garantizada con redención para el PJ de fuerza: esta vez la fuerza se usa para ARREAR, no para asustar.
+- **El trineo:** arrear los corderos prestados para el pesebre — para **el PJ de bestias**: esta vez los animales no se espantan; se dejan llevar, y eso también es un tipo de fuerza.
 - **La campana:** pulir y colgar la campana nueva del pesebre, con el cachorro de capataz. *(Y sí: la campana nueva era para el metal de la punta. El cachorro no lo sabe.)*
 
-Después, Guifré —torpe y generoso— reparte sus regalos… y le entrega a Nicolau la caja que le tiembla en las manos. Adentro, entre el azúcar y el acordeón: **su trofeo maldito** *(con cable Medusa: **la Punta del Cazador**, la cabeza de arpón rúnico de La Víbora de Hielo que casi atravesó a Löwe en forma de dragón; sin cable: "el metal más fino que he visto — para fundirlo y hacer la campana nueva")*. La pieza **zumba junto al agua** — un tono bajo, de campana sumergida. Guifré no sabe lo que trae.
+Después, Guifré —torpe y generoso— reparte sus regalos casa por casa, **imitando el circuito de Nicolau sin tener su oficio: los suyos nacen de la culpa, no del amor**. Y le entrega a Nicolau la caja que le tiembla en las manos. Adentro, entre el azúcar y el acordeón: **su trofeo maldito** *(con cable Medusa: **la Punta del Cazador**, la cabeza de arpón rúnico de La Víbora de Hielo que casi atravesó a Löwe en forma de dragón; sin cable: "el metal más fino que he visto — para fundirlo y hacer la campana nueva")*. La pieza **zumba junto al agua** — un tono bajo, de campana sumergida. Guifré no sabe lo que trae.
 
 Y cuando la caleta entera se reúne para la ceremonia, las **luces del puerto se apagan una a una**, de afuera hacia adentro, como dedos que cierran una mano. La noche empieza mal.
 
 ## Acto IV — La misa primitiva (~25 min)
 
-La barca del pesebre se ilumina. La **misa**: el himno de entrada (toda la caleta, armonías de nutria — la mesa puede sumar una línea si quiere), la **lectura de la Carta Vieja** — frases legibles entre manchas de sal, en una lengua *más vieja que el mundo* — la respuesta del pueblo, el Crismón repartido (galletas: sabor a pan de otro mar), y el saludo de la paz con hocicos. *"La paz sea contigo"* se dice con la nariz. Corta, cálida y **sincera**: esta es la fe que sostiene el sello; no jugarla como broma.
+La **iglesia de los domos** espera llena — la acústica de la piedra apilada devuelve cada voz como si fuera coro. Afuera, la barca del pesebre se ilumina. La **misa**: el himno de entrada (toda la caleta, armonías de nutria — la mesa puede sumar una línea si quiere), la **lectura de la Carta Vieja** — frases legibles entre manchas de sal, en una lengua *más vieja que el mundo* — la respuesta del pueblo, el Crismón repartido (galletas: sabor a pan de otro mar), y el saludo de la paz con hocicos. *"La paz sea contigo"* se dice con la nariz. Corta, cálida y **sincera**: esta es la fe que sostiene el sello; no jugarla como broma.
 
 ## Acto V — El villancico y el desenlace (~75 min)
 
@@ -79,6 +82,8 @@ Al terminar la misa, la Bestia llega: una **sombra del tamaño de la barca** que
 **El tercer verso.** "La promesa" solo lo canta completo el ovispo. Nicolau lo abre… y **la voz se le quiebra**: es viejo, la noche es larga, y este año la Bestia pesa más *(los ancianos lo comentan en voz baja: "no recordábamos un invierno tan pesado"; nadie sabe decir por qué)*. Faltan 2 Notas de Progreso y la sombra ya rompe hielo junto al muelle.
 
 Y entonces, desde el fondo del círculo, una voz ronca de sal y años se suma al verso. **Guifré.** Nicolau lo educó; **es el único vivo además del ovispo que conoce el tercer verso completo.** Su tirada de Cantor sale con ventaja *(la mesa decide si le cede el verso: el gesto público de recibirlo es parte del final — Kaja misma le sostiene la linterna)*.
+
+Y que nadie espere la confesión: **Guifré no canta arrepentido — porque no lo está, del todo.** Canta por Nicolau, que es la única puerta que nunca lo echó. O canta para mostrarles de qué está hecho ahora. La mesa decidirá qué escuchó el pueblo; el verso suena igual de las dos maneras.
 
 **Desenlace por defecto — el año se renueva:** el villancico se completa con **dos voces donde siempre hubo una**. El mar se queda quieto como vidrio por un latido — *los viejos dicen que eso no pasaba desde sus abuelos* — y la sombra, quieta por fin, se recuesta sobre el hielo con sus dos cachorros, respira, y se disuelve en niebla **hasta la próxima Vigilia**. La caleta exhala: el sello aguantó un año más — y esta vez lo cantó el prófugo con su pastor.
 

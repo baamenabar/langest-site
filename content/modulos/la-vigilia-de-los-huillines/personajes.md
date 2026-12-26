@@ -21,9 +21,13 @@ Lleva el **báculo episcopal del ovispo original**: un bastón de pastor con la 
 
 ## Guifré, el chamán de las tormentas — el prófugo
 
-Viejo ya, mojado hasta el alma, abrigo de pieles mal remendado y una caja de regalos atada con cuerda de barco. **El pueblo desconfía de él**: criado por Nicolau en la casa del pastor, pero los problemas lo siguen como las gaviotas siguen a los botes — tormentas que llegan cuando él zarpa, rescates que terminan en deudas, años enteros fuera. Esta vez vuelve **particularmente cansado y agobiado por lo que ha sido su último año**, y trae **regalos para ser bien recibido**: cuchillos buenos, azúcar, un acordeón de hueso, juguetes de latón — y **algo más** que él no sabe que trae *(ver la aventura: el regalo que canta)*.
+Viejo ya, mojado hasta el alma, abrigo de pieles mal remendado y una caja de regalos atada con cuerda de barco. **Vuelve porque es el único lugar del mundo donde todavía lo quieren.** Y aun así lo reciben como merece ser recibido: con **confrontación**. El pueblo lo crítica de frente — el trabajo poco digno, los años fuera, y sobre todo *a quién sirve*: los del muelle distinguen fino — **comerciar es otra cosa** (se vende el pescado a quien sea) — **servir** a un señor que no es Dios es la falta. Guifré no se defiende con excusas: sostiene que el poder es su oficio y que nadie en estos fiordos regala tormentas.
 
-**Es el único vivo además del ovispo que conoce el tercer verso completo.** Eso lo hace la llave emocional del clímax, gústele o no al pueblo.
+**No ha vuelto arrepentido.** Sigue buscando el poder, y el poder lo ha ido corrompiendo — vende sus poderes y su conocimiento *(ranura de campaña: en la Amenaza de la Medusa, a Medusa misma — es el Chamán de las Tormas)* porque ya no sabe hacer otra cosa. **Pero no todo está perdido**: valora a su familia de verdad — es lo único que no ha aprendido a vender. Y sin quererlo, sin buscarlo, **se está volviendo modelo de los más chicos**: el señor de las tormentas repartió juguetes de latón al llegar, y las crías lo miran como se mira a un rey. Nicolau ve eso, y es el miedo de verdad del viejo ovispo: no lo que Guifré hizo — lo que los niños están aprendiendo a admirar.
+
+**Trae regalos, como Nicolau** — y es la copia más dolorosa del pueblo: el ovispo reparte por amor; el prófugo reparte **por culpa**. Cuchillos buenos (a este pueblo obsesionado con las herramientas, sabe regalar), azúcar, un acordeón de hueso, juguetes de latón — y **algo más** que él no sabe que trae *(ver la aventura: el regalo que canta)*.
+
+**Es el único vivo además del ovispo que conoce el tercer verso completo.** La llave del poder del villancico — la carga y la tentación de un hombre que colecciona poderes. Eso lo hace la llave emocional del clímax, gústele o no al pueblo.
 
 ### La ranura del prófugo — tres variantes
 
@@ -43,7 +47,9 @@ Matriarca del muelle: teje, manda y no sonríe. La que más desconfía de Guifr�
 
 ## Tintín
 
-Un cachorro Huilline que se enamora de la cosa más rara que haya entrado a la caleta *(en la campaña Medusa: Nygel y sus remos de hierro; genérico: el PJ más extraño de la mesa)* y no se despega. Rema con dos palitos todo el día. Bit de comedia con corazón.
+Un cachorro Huilline que se enamora de su héroe y no se despega: **remando con dos palitos** detrás de su elegido todo el día. *(En la mesa del León: **Nygel** — el semi-orco taciturno y fiel, **ovejero en una vida previa**, que este pueblo de lana entiende mejor que cualquier otro lugar donde ha estado; o **Aumelle**, el halfling alto que no se agarra de las cosas.)* Bit de comedia con corazón — y la escena en que Tintín "remó" por primera vez a solas es la que nadie de la mesa va a olvidar.
+
+*(Y aparte de Tintín: **a Sardan lo mira toda la caleta** — para un pueblo que cree que Dios labra las piedras, un ser hecho de material puesto por manos ajenas es una pregunta andante. Nadie lo insulta; lo miran mucho. Eso va por cuenta del pueblo entero, no de los cachorros.)*
 
 ## Los Tres
 
