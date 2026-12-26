@@ -1,6 +1,6 @@
 ---
 title: "La aventura: la Wiehnacht"
-description: "El plan completo del one-shot en dos sesiones: la bienvenida, el rescate de los cachorros, la misa, el villancico como desafío y los finales."
+description: "El plan completo del one-shot en una sesión: la bienvenida, el rescate de los cachorros, la misa, el villancico como desafío y los finales."
 date: "2026-12-26"
 modulo: la-vigilia-de-los-huillines
 categories: [aventura]
@@ -9,42 +9,61 @@ tags: [huillines, plan-de-sesion, one-shot, navidad]
 
 # La aventura: la Wiehnacht
 
-*Dos sesiones de una noche cada una. Festivo y acogedor, con un encuentro intermedio ligero y un clímax que no se gana con espadas: se canta bien y a tiempo.*
+*Una sesión de una noche (~4 horas). Festivo y acogedor, con un encuentro intermedio ligero y un clímax que no se gana con espadas: se canta bien y a tiempo.*
 
 > **Continuidad:** en la campaña *La Amenaza de la Medusa* se juega pegada a la salida del Laberinto de las Islas — ni un día in-game. Como one-shot independiente: cualquier noche de invierno en la que los héroes busquen puerto.
 
+**Estructura de la sesión:**
+
+| Acto | Escena | Tiempo |
+|---|---|---|
+| I | La bienvenida fría y la tibia | ~45 min |
+| II | Los cachorros *(encuentro intermedio)* | ~45 min |
+| III | El regalo que canta | ~20 min |
+| IV | La misa primitiva | ~25 min |
+| V | El villancico y el desenlace | ~75 min |
+| Cierre | Los regalos | ~15 min |
+
+*Con pausas y roleo libre, cuenta 4 horas. Variante noche doble: cortar justo después del apagón de luces del Acto III — ver al final.*
+
 ---
 
-## Sesión 1 — La bienvenida fría y la tibia
+## Acto I — La bienvenida fría y la tibia (~45 min)
 
-**1. Llegada (20 min).** El barco de los héroes entra a la caleta al atardecer. Huele a resina, pescado ahumado y una cosa más: **pan dulce**. Los Huillines reconocen el barco — los recibirán como invitados de honor, con niños en el muelle, chaleco de honor y navegación de estrove. **Pero hay un bote apartado**: el de Guifré, que llega casi al mismo tiempo por el otro costado. La bienvenida a él es un silencio con ojos. Solo **Nicolau** baja a abrazarlo. Que la mesa vea las dos bienvenidas la una junto a la otra: esa es la tesis de la noche.
+**La llegada (20 min).** El barco de los héroes entra a la caleta al atardecer. Huele a resina, pescado ahumado y una cosa más: **pan dulce**. Los Huillines los reciben como invitados de honor — niños en el muelle, chaleco de honor, navegación de estrove. **Pero hay un bote apartado**: el de Guifré, que llega casi al mismo tiempo por el otro costado. La bienvenida a él es un silencio con ojos. Solo **Nicolau** baja a abrazarlo. Que la mesa vea las dos bienvenidas la una junto a la otra: esa es la tesis de la noche.
 
-**2. La caleta (30 min).** Tour libre: la playa del pesebre, la Carta Vieja en su urna de cera, los talleres de lana, el horno de las galletas, la atalaya. NPCs de color en pantalla: [la Vieja Kaja](/modulos/la-vigilia-de-los-huillines/personajes/), **Los Tres** (los reyes del circuito, recién llegados), **Tintín** y las **familias refugiadas** con rumores frescos.
+**La caleta y la primera cena (25 min).** Tour rápido: la playa del pesebre (la barca bocabajo), la **Carta Vieja** en su urna de cera, los talleres de lana, el horno de las galletas, la atalaya. NPCs de color en pantalla: [la Vieja Kaja](/modulos/la-vigilia-de-los-huillines/personajes/), **Los Tres** —los reyes del circuito, recién llegados—, **Tintín** y las **familias refugiadas** con rumores frescos.
 
-**3. El encuentro intermedio — Los cachorros (45–60 min).** Al anochecer, gritos en la **marisquera inundada**: **dos cachorros de Grampus** quedaron atrapados cuando la marea subió (la madre los metió ahí para que estuvieran calientes, y el hielo cerró la boca del túnel). La **madre ronda la grieta**, agitada — más de lo que ningún Huilline recuerda. El pueblo no puede cantarle: el villancico solo funciona completo, en la Vigilia, desde los tres lugares. Los héroes tienen una hora de marea antes de que la bodega se llene.
+Y en la cena, la etiqueta: alguien traza **el arco del saludo del pez** frente a cada PJ. Quien lo completa —por fe, instinto o buena suerte— es recibido "de los nuestros" esa noche.
+
+## Acto II — Los cachorros (~45 min)
+
+Al anochecer, gritos en la **marisquera inundada**: **dos cachorros de Grampus** quedaron atrapados cuando la marea subió (la madre los metió ahí para que estuvieran calientes, y el hielo cerró la boca del túnel). La **madre ronda la grieta**, agitada — más de lo que ningún Huilline recuerda. El pueblo no puede cantarle: el villancico solo funciona completo, en la Vigilia, desde los tres lugares. Los héroes tienen una hora de marea antes de que la bodega se llene.
 
 - **El rescate:** inmersión en agua oscura (los Huillines prestan arpones-lámpara), agujeros de foca como respiraderos, y la boca del túnel de hielo que hay que abrir — momento de lujo para el PJ de fuerza (palancas, remos, hombro). **El ranger/hablador de bestias** calma a la madre desde la grieta (movimientos lentos, sin contacto visual directo). **El no-respirador/no-cansable** (constructo, muerto-vivo, semiaquático) es el que baja mejor — y los cachorros lo adoptan de inmediato. **El lanzador de fuego/rugidos**: ojo — su herramienta es **la equivocada** aquí: el humo y el estruendo espantan a las crías y encienden a la madre. Si la usa, la mesa aprende en vivo la doctrina Huilline: *la fuerza dobla el problema*. **El sensitivo** siente algo al tocar el hielo: frío — pero uno *inteligente*, con sueño encima.
 - **Si va mal (combate ligero):** la madre golpea el hielo — usa el bloque de [La madre Grampus](/modulos/la-vigilia-de-los-huillines/petarskala/). No persigue a los héroes al mar abierto: pelea **para llegar a sus crías**. Termina cuando las crías salen, punto.
 - **Recompensa social:** la caleta entera lo ve. Kaja no sonríe pero entrega lana "para el muñeco de nieve y su familia". Y la madre, al llevarse a sus cachorros, **los mira a cada uno un segundo** — y a Guifré dos. *(Siembra del clímax: la Bestia no es el monstruo de la noche; es una vecina estresada.)*
 
-**4. El regalo que canta (30 min, cliffhanger).** De vuelta, el pueblo prepara el canasto de la Vigilia. Guifré, torpe y generoso, reparte sus regalos… y le entrega a Nicolau la caja que le tiembla en las manos. Adentro, entre el azúcar y el acordeón: **su trofeo maldito** *(con cable Medusa: la Punta del Cazador; sin cable: el metal más fino que ha visto, para fundirlo y hacer la campana nueva del pesebre)*. La pieza **zumba junto al agua** — un tono bajo, de campana sumergida. Guifré no sabe lo que trae.
+## Acto III — El regalo que canta (~20 min)
 
-Esa noche, al tocar campana a campana, las **luces del puerto se apagan una a una**, de afuera hacia adentro, como dedos que cierran una mano. Fin de sesión 1.
+De vuelta, el pueblo prepara el canasto de la Vigilia y los héroes ayudan — **2–3 mini-escenas a elección de la mesa** (cada una es roleo puro con un toque mecánico y suma **+1 a la tirada grupal de la noche**):
 
----
-
-## Sesión 2 — La Wiehnacht
-
-**1. El día de la Vigilia (40 min).** Mañana gris, mar quieta, el pueblo entero trabajando para la noche: hornear el Crismón, colgar las lucecitas del bautismo, ensayar los versos. Tareas de mesa — cada PJ elige dónde ayudar (cada tarea es una escena de roleo con un toque mecánico y una recompensa social: +1 a la tirada grupal de la noche):
-- **El pesebre:** tallar/arreglar las figuras — el PJ "de otra madera" (constructo, muerto-vivo, forastero raro) es invitado formalmente a tallar **la figura del pescador** de este año. La aceptación de la caleta, hecha artesanía.
-- **La lana:** rematar los chalecos de regalo — el regalo de chaleco es una adopción *(recompensa — ver abajo)*.
-- **La misa:** ensayar las respuestas con Nicolau — escena entera para el PJ sacerdotal/devoto de la mesa.
+- **La lana:** rematar los chalecos de regalo — el regalo de chaleco es una adopción *(recompensa — ver el cierre)*.
+- **El ensayo:** las respuestas de la misa con Nicolau — escena entera para el PJ sacerdotal/devoto de la mesa.
 - **El trineo:** arrear los corderos prestados para el pesebre — comedia garantizada con redención para el PJ de fuerza: esta vez la fuerza se usa para ARREAR, no para asustar.
-- **La campana:** pulir y colgar la campana nueva del pesebre — con el cachorro capataz. *(Y sí: la campana nueva era para el metal de la punta. El cachorro no lo sabe.)*
+- **La campana:** pulir y colgar la campana nueva del pesebre, con el cachorro de capataz. *(Y sí: la campana nueva era para el metal de la punta. El cachorro no lo sabe.)*
 
-**2. La misa primitiva (30 min, roleo puro).** Caída la noche, la barca del pesebre se ilumina. El himno de entrada (toda la caleta, armonías de nutria — la mesa puede sumar una línea), la **lectura de la Carta Vieja** — frases legibles entre manchas de sal, en una lengua *más vieja que el mundo* — la respuesta del pueblo, el Crismón repartido (galletas: sabor a pan de otro mar), y el saludo de la paz con hocicos. Corta, cálida y **sincera**: esta es la fe que sostiene el sello; no jugarla como broma.
+Después, Guifré —torpe y generoso— reparte sus regalos… y le entrega a Nicolau la caja que le tiembla en las manos. Adentro, entre el azúcar y el acordeón: **su trofeo maldito** *(con cable Medusa: **la Punta del Cazador**, la cabeza de arpón rúnico de La Víbora de Hielo que casi atravesó a Löwe en forma de dragón; sin cable: "el metal más fino que he visto — para fundirlo y hacer la campana nueva")*. La pieza **zumba junto al agua** — un tono bajo, de campana sumergida. Guifré no sabe lo que trae.
 
-**3. El villancico — el desafío de la Vigilia (60–75 min).** Al terminar la misa, la Bestia llega: una **sombra del tamaño de la barca** que rompe el hielo del horizonte, agitada. Empieza el **Villancico del Paso**: tres versos desde tres lugares (muelle, pesebre, atalaya), cantados *contra* el avance de la sombra.
+Y cuando la caleta entera se reúne para la ceremonia, las **luces del puerto se apagan una a una**, de afuera hacia adentro, como dedos que cierran una mano. La noche empieza mal.
+
+## Acto IV — La misa primitiva (~25 min)
+
+La barca del pesebre se ilumina. La **misa**: el himno de entrada (toda la caleta, armonías de nutria — la mesa puede sumar una línea si quiere), la **lectura de la Carta Vieja** — frases legibles entre manchas de sal, en una lengua *más vieja que el mundo* — la respuesta del pueblo, el Crismón repartido (galletas: sabor a pan de otro mar), y el saludo de la paz con hocicos. *"La paz sea contigo"* se dice con la nariz. Corta, cálida y **sincera**: esta es la fe que sostiene el sello; no jugarla como broma.
+
+## Acto V — El villancico y el desenlace (~75 min)
+
+Al terminar la misa, la Bestia llega: una **sombra del tamaño de la barca** que rompe el hielo del horizonte, agitada — más de lo que ningún Huilline recuerda. Empieza el **Villancico del Paso**: tres versos desde tres lugares (muelle, pesebre, atalaya), cantados *contra* el avance de la sombra.
 
 **Mecánica — Notas de Progreso y Notas de Peligro** *(la misma gramática de los viajes de El Rastro Helado; reutilizable en cualquier sistema con d20)*:
 
@@ -57,7 +76,7 @@ Esa noche, al tocar campana a campana, las **luces del puerto se apagan una a un
 - **El trofeo:** mientras siga en tierra, zumba y suma 1 Nota de Peligro por verso. Se lo puede **silenciar** (Campanero), **devolver al mar** (alguien nada hasta la grieta y lo suelta — Guifré se ofrece al instante: es su regalo, su culpa), o **cantarle por encima** (CD de Cantor +2 mientras esté en tierra).
 - **El villancico de verdad (opcional, recomendado):** si en el clímax la mesa canta en vivo un villancico real — un minuto basta: "Riu Riu Chiu", "Adeste Fideles", el que salga — la caleta entera les sigue a ciegas: **+2 Notas de Progreso y se anulan las Notas de Peligro acumuladas**. Una vez por Vigilia. Que la mesa lo viva como un regalo, no como una prueba.
 
-**4. El tercer verso y el desenlace (30 min).** El tercer verso — "la promesa" — solo lo canta completo el ovispo. Nicolau lo abre… y **la voz se le quiebra**: es viejo, la noche es larga, y este año la Bestia pesa más *(los ancianos lo comentan en voz baja: "no recordábamos un invierno tan pesado"; nadie sabe decir por qué)*. Faltan 2 Notas de Progreso y la sombra ya rompe hielo junto al muelle.
+**El tercer verso.** "La promesa" solo lo canta completo el ovispo. Nicolau lo abre… y **la voz se le quiebra**: es viejo, la noche es larga, y este año la Bestia pesa más *(los ancianos lo comentan en voz baja: "no recordábamos un invierno tan pesado"; nadie sabe decir por qué)*. Faltan 2 Notas de Progreso y la sombra ya rompe hielo junto al muelle.
 
 Y entonces, desde el fondo del círculo, una voz ronca de sal y años se suma al verso. **Guifré.** Nicolau lo educó; **es el único vivo además del ovispo que conoce el tercer verso completo.** Su tirada de Cantor sale con ventaja *(la mesa decide si le cede el verso: el gesto público de recibirlo es parte del final — Kaja misma le sostiene la linterna)*.
 
@@ -67,12 +86,19 @@ Y entonces, desde el fondo del círculo, una voz ronca de sal y años se suma al
 
 > **Nota DM — carta abierta, sin mecánica:** si una noche el canto no alcanzara, el pago viejo de la Bestia sigue siendo el de siempre — una vida. Guifré, el único que conoce el precio real, sería el candidato natural al gesto final *(la redención completa, dicha sin decirlo)*. Cuándo, cómo y si alguna vez: **por refinar — queda abierto.**
 
-**5. Los regalos (20 min).** Al alba, la caleta reparte:
+## Cierre — Los regalos (~15 min)
+
+Al alba, la caleta reparte:
+
 - **Los chalecos** tejidos durante la sesión — cada uno con el ichthys en el pecho y el nombre del PJ en el cuello, en la lengua vieja. *(Mecánico: protección contra el frío no-mágico; en El Rastro Helado, resta 1 Punto de Peligro por etapa congelada.)*
 - **Las galletas del Crismón** para el viaje (6 unidades: curan 2d4+2; "saben a pan de otro mar").
 - **La Bendición del Pastor:** Nicolau bendice a cada PJ con el báculo — una vez por sesión, cada PJ puede volver a tirar un dado. *"Para lo que se viene."*
 - **El regalo del prófugo** *(ranura de campaña; con cable Medusa)*: Guifré entrega **cartas y mapas** que saqué del enemigo — posiciones, rutas de patrulla, y una orden repetida que adelanta el siguiente arco de tu campaña.
 - Y el cachorro le regala a su PJ favorito un palito. Es su remo. Están los dos muy orgullosos.
+
+## Variante noche doble
+
+Si la mesa prefiere extenderlo: cortar justo después del **apagón de luces** del Acto III. La segunda noche abre con la tarde completa de preparativos (todas las mini-escenas disponibles en vez de 2–3), la misa y el villancico.
 
 ## Modo cozy (alternativa)
 

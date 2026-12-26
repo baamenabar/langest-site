@@ -12,7 +12,7 @@ aliases: ["/campaigns/la-amenaza-de-la-medusa/prep/la-vigilia-de-los-huillines/"
 
 # La Vigilia de los Huillines
 
-Un **one-shot navideño modular** para 4–5 personajes de nivel 6–7, en dos sesiones de una noche. Los **Huillines** —nutrias pescadoras que llegaron de "la otra orilla" hace siglos y celebran la Navidad del mundo que dejaron— reciben a los héroes como invitados de honor en su Nochebuena. La fiesta es también un rito: el **Villancico del Paso** mantiene dormida a la Bestia que ronda la caleta. Y esta noche vuelve **Guifré**, el prófugo de la casa, cargado de regalos… y de un problema que no sabe que trae.
+Un **one-shot navideño modular** para 4–5 personajes de nivel 6–7, en **una sesión de una noche (~4 horas)**. Los **Huillines** —nutrias pescadoras que llegaron de "la otra orilla" hace siglos y celebran la Navidad del mundo que dejaron— reciben a los héroes como invitados de honor en su Nochebuena. La fiesta es también un rito: el **Villancico del Paso** mantiene dormida a la Bestia que ronda la caleta. Y esta noche vuelve **Guifré**, el prófugo de la casa, cargado de regalos… y de un problema que no sabe que trae.
 
 ## Temas de la aventura
 
@@ -30,7 +30,7 @@ El módulo se compone de piezas independientes: tómalo completo o toma solo lo 
 | [El pueblo: los Huillines](/modulos/la-vigilia-de-los-huillines/los-huillines/) | Cultura, fe y costumbres de una sociedad otterfolk cristiana | ✅ Sí |
 | [El lugar: Petarskala y el Grampus](/modulos/la-vigilia-de-los-huillines/petarskala/) | La caleta, sus sitios, la Bestia y sus crías | ✅ Sí |
 | [Personajes](/modulos/la-vigilia-de-los-huillines/personajes/) | Nicolau, Guifré y el elenco, con ranuras de campaña | ✅ Sí (Guifré tiene variantes) |
-| [La aventura: la Wiehnacht](/modulos/la-vigilia-de-los-huillines/la-vigilia/) | Las dos sesiones, el villancico como desafío, los finales | ⚠️ Núcleo agnóstico + cable opcional |
+| [La aventura: la Wiehnacht](/modulos/la-vigilia-de-los-huillines/la-vigilia/) | La sesión completa en cinco actos, el villancico como desafío, los finales | ⚠️ Núcleo agnóstico + cable opcional |
 | [Apéndice DM: las puertas](/modulos/la-vigilia-de-los-huillines/apendice-dm/) | La cosmología secreta del sello *(solo DM)* | ⚠️ Opcional |
 
 ### Cómo se monta en tu campaña — las cinco ranuras
