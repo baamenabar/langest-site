@@ -57,4 +57,11 @@ No son de la caleta: cada Vigilia llegan **visitantes de tres caletas hermanas**
 
 ## Las familias refugiadas
 
-Llegaron esta estación huyendo de "la herida del sur" *(ranura: en tu campaña, de TU catástrofe en curso)*. Inquietas, agradecidas, con rumores frescos — el canal natural para meter la amenaza de tu campaña en la fiesta sin romper el tono.
+Dos familias llegaron esta estación huyendo del sur — de "la herida del sur" *(ranura: en tu campaña, de TU catástrofe en curso)*:
+
+- **Nenna**, joven de una caleta del fondo, con **su cachorro de medio año** — nacido en la huida, sobre el agua. La caleta lo nombrará en su primera nit de Nadal, y esa primera nit de Nadal es ESTA noche: el bautizo del nombre es parte de la misa, si la mesa lo quiere.
+- **La abuela Sorna**, más vieja que la línea del mar, con **siete cachorros** — nacidos en cuatro caletas distintas: la red entera de un vistazo. Los siete callaron durante toda la travesía en el bote de cuero, dice ella, "y eso espantó más que la mar". El mayor de los siete ya pesca solo — y es él a quien la mar casi se lleva en la última pesca.
+
+**Lo que cuentan** *(el informe del sur, en voz baja, entre el huilline y el humano)*: el frío que crece desde los Dedos Gelados, más que nunca — casas de marea con la parte de piedra congelada entera; llumenys muertos en negro; salmones que dejaron de subir; focas que huyeron al mar abierto; y en las noches claras, **naves de negra vela que pescan de noche y dejan la mar muerta** *(cable Medusa: la flota, cosechando)*. La frase de Sorna para el sur entero: *«el invierno llegó por allá primero.»*
+
+*(Ranura de campaña: estos relatos son el "informe del clima" de tu campaña — por aquí entra la amenaza de fondo sin romper la fiesta.)*

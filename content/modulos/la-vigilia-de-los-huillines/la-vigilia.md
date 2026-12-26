@@ -18,7 +18,7 @@ tags: [huillines, plan-de-sesion, one-shot, navidad]
 | Acto | Escena | Tiempo |
 |---|---|---|
 | I | La bienvenida fría y la tibia | ~45 min |
-| II | Los cachorros *(encuentro intermedio)* | ~45 min |
+| II | La última pesca del paso *(encuentro intermedio)* | ~45 min |
 | III | El regalo que canta y los juegos de la tarde | ~45 min |
 | IV | La misa primitiva | ~25 min |
 | V | El villancico y el desenlace | ~75 min |
@@ -38,13 +38,22 @@ Y no es solo silencio: en la cena, varios adultos **lo confrontan de frente** �
 
 Y en la cena, la etiqueta: alguien traza **el arco del saludo del pez** frente a cada PJ. Quien lo completa —por fe, instinto o buena suerte— es recibido "de los nuestros" esa noche.
 
-## Acto II — Los cachorros (~45 min)
+En la mesa del fondo, **la mesa de los refugiados** — las dos familias que llegaron esta estación huyendo del sur: **Nenna**, joven de una caleta del fondo, con **su cachorro de medio año** (nacido en la huida, sobre el agua: esta noche la caleta lo pondrá nombre, como se hace con el primer cachorro nuevo de Petarskala), y **la abuela Sorna**, más vieja que la línea del mar, con **siete cachorros** — nacidos en cuatro caletas distintas: la red entera de un vistazo. *Los siete callaron durante toda la travesía en el bote de cuero, dice ella, "y eso espantó más que la mar".* Lo que cuentan, en voz baja, entre el huilline y el humano: **el frío que crece desde los Dedos Gelados crece más que nunca** — en su caleta las casas de marea amanecieron con la parte de piedra **congelada entera**; los llumenys se les murieron en negro; los salmones dejaron de subir primero allá; las focas ni aparecieron; y en las noches claras se ven **naves de negra vela que pescan de noche y dejan la mar muerta** *(cable Medusa: la flota, cosechando)*. La frase de Sorna para el sur entero: *«el invierno llegó por allá primero.»*
 
-Al anochecer, gritos en la **marisquera inundada**: **dos cachorros de Grampus** quedaron atrapados cuando la marea subió (la madre los metió ahí para que estuvieran calientes, y el hielo cerró la boca del túnel). La **madre ronda la grieta**, agitada — más de lo que ningún Huilline recuerda. El pueblo no puede cantarle: el villancico solo funciona completo, en la Vigilia, desde los tres lugares. Los héroes tienen una hora de marea antes de que la bodega se llene.
+## Acto II — La última pesca del paso (~45 min)
 
-- **El rescate:** inmersión en agua oscura (los Huillines prestan arpones-lámpara), agujeros de foca como respiraderos, y la boca del túnel de hielo que hay que abrir — momento de lujo para el PJ de fuerza (palancas, hombro). **El ranger/hablador de bestias** calma a la madre desde la grieta (movimientos lentos, sin contacto visual directo). **El no-respirador/no-cansable** (constructo, muerto-vivo, semiaquático) es el que baja mejor — y los cachorros lo adoptan de inmediato. **El lanzador de fuego/rugidos**: ojo — su herramienta es **la equivocada** aquí: el humo y el estruendo espantan a las crías y encienden a la madre. Si la usa, la mesa aprende en vivo la doctrina Huilline: *la fuerza dobla el problema*. **El sensitivo** siente algo al tocar el hielo: frío — pero uno *inteligente*, con sueño encima. *(En la mesa del León: Aumelle calma a la madre, Sardan baja y sale con dos crías colgadas del cuello, y el hielo del túnel espera el hombro silencioso de Nygel.)*
-- **Si va mal (combate ligero):** la madre golpea el hielo — usa el bloque de [La madre Grampus](/modulos/la-vigilia-de-los-huillines/petarskala/). No persigue a los héroes al mar abierto: pelea **para llegar a sus crías**. Termina cuando las crías salen, punto.
-- **Recompensa social:** la caleta entera lo ve. Kaja no sonríe pero entrega lana "para el muñeco de nieve y su familia". Y la madre, al llevarse a sus cachorros, **los mira a cada uno un segundo** — y a Guifré dos. *(Siembra del clímax: la Bestia no es el monstruo de la noche; es una vecina estresada.)*
+Al anochecer, la caleta organiza **la última pesca del paso**: el invierno de estos mares entra en su tramo final — las tormentas de temporada ya entran, varios pasos se congelaron, los salmones dejaron de subir los ríos y las focas huyeron al mar abierto, huyendo de osos polares, nutrias y cazadores. Las bodegas están a medio llenar y la nit de Nadal no admite posponer: **esta noche el paso cierra**. Los héroes van — invitados de honor, y con hambre de devolver favores.
+
+**1. El paso que se cierra** *(desafío de ruta, ~15 min)*: llegar a la banquisa del medio antes de que el hielo nuevo cierre la boca — tiradas grupales: **rumbo** (el lector de hielo de la mesa lee la grieta que aún respira), **fuerza** (halar el bote de cuero sobre un caballete de presión: hombro puro) y **frío** (los chalecos de lana pagan aquí su primera cuota: sin ellos, +2 a la CD).
+- *Falla divertida:* un baño rápido en hielo joven — rescate inmediato, la sensación de tinto desde adentro, y el chiste del año: *"azul de travesía por dentro, mejor todavía"*.
+
+**2. El oso de la banquisa** *(el monstruo que SÍ se mata, ~15 min)*: un **oso polar viejo** trabaja la misma banquisa, tras las mismas focas. Puede pelearse y ganarse (es bestia, no puerta: usa la ficha del Oso Polar tal cual — ver [Petarskala](/modulos/la-vigilia-de-los-huillines/petarskala/)), ahuyentarse con ruido y fuego, o negociarse a lo bestia. Y aquí el dragón de la mesa **sí es la herramienta correcta** — el contrapunto exacto de la doctrina. Los Huillines lo agradecen con la regla de oro del fiordo: **"al oso, la lanza; a ella, la canción — cada cosa con su trato."**
+
+**3. El hambre de la Bestia** *(rescate bajo presión, ~15 min)*: cuando las redes van llenas, **el Grampus ataca** — frenético, más crecido que nunca. No ataca a los héroes: ataca **la pesca** — el cuadro entero, el bote de los cazadores, la línea de la marea. Pelear con ella es la única prohibición real de la noche *(la mesa ya sabe por qué: la fuerza la dobla)*. Lo que se hace es **rescatar**: el cazador que cayó al agua —el mayor de los siete de Sorna—, la red que se hunde, el bote que canta con la marea. Tiradas de buceo y de halar contra la corriente. *(En la mesa del León: Aumelle guía entre los hielos, Nygel hala, Sardan baja por el muchacho — y Entschi siente, por primera vez, el hambre: frío que quiere.)*
+
+**Tres desenlaces:** la pesca entera a salvo (la noche brinda por los héroes), media pesca (la misa se canta "con lo que hay" — y la caleta canta igual: para eso es fe), o la pesca perdida (mal año — se siente en la cena de la Vigilia, y en la mirada de Sorna contando cabezas).
+
+**Recompensa social:** la caleta entera lo ve. Kaja no sonríe pero reteje el puño del chaleco "del que haló a mi muchacho". Y **Sorna, la abuela de los siete, queda debiendo una estrofa**: sus siete cachorros cantarán en la Vigilia el verso que ella elija *(+2 al coro de un verso, a elección de la mesa)*. Y queda una cosa clara para el clímax: **la Bestia no es un jefe de mazmorra — es una cuenta que nunca cierra.**
 
 ## Acto III — El regalo que canta y los juegos de la tarde (~45 min)
 
@@ -74,7 +83,7 @@ La **iglesia de los domos** espera llena — la acústica de la piedra apilada d
 
 ## Acto V — El villancico y el desenlace (~75 min)
 
-Al terminar la misa, la Bestia llega: una **sombra del tamaño de la barca** que rompe el hielo del horizonte, agitada — más de lo que ningún Huilline recuerda. Empieza el **Villancico del Paso**: tres versos desde tres lugares (muelle, pesebre, atalaya), cantados *contra* el avance de la sombra.
+Al terminar la misa, la Bestia llega: una **sombra del tamaño de la barca** que rompe el hielo del horizonte, **frenética** — más de lo que ningún Huilline recuerda: el invierno le entró al cuerpo, y el frío que crece desde los Dedos Gelados se lo mordisqueó entero. Empieza el **Villancico del Paso**: tres versos desde tres lugares (muelle, pesebre, atalaya), cantados *contra* el avance de la sombra.
 
 **Mecánica — Notas de Progreso y Notas de Peligro** *(la misma gramática de los viajes de El Rastro Helado; reutilizable en cualquier sistema con d20)*:
 
@@ -93,7 +102,7 @@ Y entonces, desde el fondo del círculo, una voz ronca de sal y años se suma al
 
 Y que nadie espere la confesión: **Guifré no canta arrepentido — porque no lo está, del todo.** Canta por Nicolau, que es la única puerta que nunca lo echó. O canta para mostrarles de qué está hecho ahora. La mesa decidirá qué escuchó el pueblo; el verso suena igual de las dos maneras.
 
-**Desenlace por defecto — el año se renueva:** el villancico se completa con **dos voces donde siempre hubo una**. El mar se queda quieto como vidrio por un latido — *los viejos dicen que eso no pasaba desde sus abuelos* — y la sombra, quieta por fin, se recuesta sobre el hielo con sus dos cachorros, respira, y se disuelve en niebla **hasta la próxima Vigilia**. La caleta exhala: el sello aguantó un año más — y esta vez lo cantó el prófugo con su pastor.
+**Desenlace por defecto — el año se renueva:** el villancico se completa con **dos voces donde siempre hubo una**. El mar se queda quieto como vidrio por un latido — *los viejos dicen que eso no pasaba desde sus abuelos* — y la sombra se detiene: **los ojos de linterna se le apagan uno a uno**, como se apagan las cosas que se duermen, y la mar la reabsorbe, un color más en el agua, **hasta la próxima Vigilia**. La caleta exhala: el sello aguantó un año más — y esta vez lo cantó el prófugo con su pastor.
 
 **Desenlace duro — no se completa:** la sombra pasa de largo, inquieta, **llevándose el zumbido** *(el trofeo se lo lleva al mar si nadie lo devolvió)*. Mal año para la caleta — redes rotas, tormentas — y el tercer verso queda pendiente, con la promesa del próximo año.
 
@@ -115,7 +124,7 @@ Si la mesa prefiere extenderlo: cortar justo después del **apagón de luces** d
 
 ## Modo cozy (alternativa)
 
-Sin villano y sin Bestia agitada: el rescate de los cachorros es el único "encuentro", la Vigilia es puro roleo, y el desenlace es simplemente **el mejor año de la caleta**. El Apéndice DM se reduce a una línea en tu cuaderno.
+Sin villano y sin Bestia frenética: la última pesca es el único "encuentro" (el oso incluido), la Vigilia es puro roleo, y el desenlace es simplemente **el mejor año de la caleta**. El Apéndice DM se reduce a una línea en tu cuaderno.
 
 ## Preparación del DM (checklist)
 
@@ -123,4 +132,4 @@ Sin villano y sin Bestia agitada: el rescate de los cachorros es el único "encu
 - [ ] Decidir qué hay bajo la caleta en TU campaña (o usar el Apéndice DM tal cual).
 - [ ] Música: **"Riu Riu Chiu"** (villancico — es el Villancico del Paso hecho canción real); viento y campanas sumergidas para la Bestia.
 - [ ] Props: galletas de verdad (si el horno acompaña), una caja de regalo con algo que *suene* metálico.
-- [ ] Confirmar nivel de la mesa (6–7 diseñado; escalable en la madre Grampus y los Sueños de la Mar).
+- [ ] Confirmar nivel de la mesa (6–7 diseñado; escalable en el oso de la banquisa y los Sueños de la Mar).

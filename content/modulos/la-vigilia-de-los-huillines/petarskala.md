@@ -1,6 +1,6 @@
 ---
 title: "El lugar: Petarskala y el Grampus"
-description: "La caleta Huilline —el muelle de hueso, la iglesia de domos, las casas de marea— y la Bestia que ronda la noche larga con sus dos crías."
+description: "La caleta Huilline —el muelle de hueso, la iglesia de domos, las casas de marea— y el Grampus: el demonio hambriento que ronda la noche larga."
 date: "2026-12-26"
 modulo: la-vigilia-de-los-huillines
 categories: [aventura]
@@ -21,7 +21,7 @@ Una ensenada abrigada entre fiordos fríos. **Poca madera en esta región**: la 
 3. **Las casas de marea** — las viviendas Huilline: muros de piedra seca **con huecos esperando la piedra adecuada** (algunos aguardan desde hace generaciones), vigas de hueso, techos de cuero. **Y anfibias como su gente**: la parte de piedra de cada casa está a nivel del mar — **con la pleamar se inunda**, y esa es la pieza fría y limpia donde viven los mariscos en temporada y se guarda lo que el mar respeta. La familia vive arriba, en la parte de hueso y cuero que la marea no toca.
 4. **La playa del pesebre** — donde se clava la barca bocabajo para la Vigilia; el resto del año, canchas de secado de redes.
 5. **La Loma** — colina con toboganes de hielo de los niños y la **atalaya** (uno de los tres puestos del villancico).
-6. **La marisquera inundada** — bodega de mariscos medio hundida bajo el hielo del borde norte, con grieta de foca. Escenario del rescate de los cachorros.
+6. **La marisquera inundada** — bodega de mariscos medio hundida bajo el hielo del borde norte, con grieta de foca: el frigorífico del pueblo, y la puerta de buceo de los más chicos.
 7. **La Casa Larga** — la casa comunal, la más grande de las casas de marea: cocinas de piedra, ollas, pescado ahumado hasta las vigas de hueso, y la mesa donde los ancianos juegan a los naipes de hueso.
 8. **La gruta del pastor** — la gruta de Nicolau: la alacena del báculo, la urna de cera con la **Carta Vieja**, y camas para visitantes de honor.
 9. **El horno de la Vigilia** — de piedra, por supuesto: donde se hornea el pan de la travesía, las hostias y las galletas del Crismón.
@@ -31,19 +31,19 @@ Una ensenada abrigada entre fiordos fríos. **Poca madera en esta región**: la 
 
 ## El Grampus
 
-La **Bestia de la Vigilia**: enorme, de la viejaagua, con garras de ancla, pelaje de quelpo enredado y ojos como luces de linterna bajo el agua. Roba peces, deshace redes y arrastra mala suerte. No es un monstruo de mazmorra: es **una vecina salvaje y estresada** que cumplió un rol en la travesía — y que la comunidad lleva generaciones sosteniendo a base de canto.
+La **Bestia de la Vigilia**: enorme, de la viejaagua, garras de ancla, pelaje de quelpo, ojos como luces de linterna bajo el agua. **No es maternal ni comunal: es un demonio del invierno.** No tiene crías, ni parientes, ni rebaño — tiene **hambre** y **paciencia**: roba peces, deshace redes, arrastra el frío del sur; cada robo es fuerza que guarda.
 
-- **No se puede matar: vuelve desde los sueños.** La mataron una vez — la primera generación — y al día siguiente volvió, salida de sus sueños. (Es la raíz de la doctrina y la escena que todas las abuelas cuentan igual.)
-- **El villancico la duerme** un año por Vigilia completa. *(Mecánica en [La aventura](/modulos/la-vigilia-de-los-huillines/la-vigilia/).)*
-- **Tiene dos cachorros** — traviesos, gorditos, con la misma lumbre en los ojos. Cualquier mesa se va a enamorar de ellos.
-- **Este año está agitada** — más de lo que nadie recuerda. *(Causa según tu campaña: en el Apéndice DM; en una campaña sin cosmología de puertas, basta "un invierno raro" o "algo nuevo huele mal en el mar".)*
+- **No se puede matar: vuelve desde los sueños.** La mataron una vez — la primera generación — y volvió, salida de sus sueños. (Es la raíz de la doctrina y la escena que todas las abuelas cuentan igual.)
+- **El villancico lo duerme** un año por Vigilia completa — y de paso **dispersa la energía** que acumuló durante el invierno. La doctrina no es crueldad ni cariño: es **contención**. *(Mecánica en [La aventura](/modulos/la-vigilia-de-los-huillines/la-vigilia/).)*
+- **Despierto, es formidable** — por eso la regla de oro: nadie pelea con la Bestia.
+- **Este fin de invierno está frenético** — más de lo que nadie recuerda: el hambre de la temporada (pasos congelados, salmones parados, focas refugiadas en mar abierto huyendo de osos, nutrias y cazadores) y **el frío que crece desde los Dedos Gelados más que nunca**. *(Causa según tu campaña: en el Apéndice DM; en una campaña sin cosmología de puertas, basta "un invierno raro" o "algo nuevo huele mal en el mar".)*
 
 *(Grampus: palabra vieja de mar de la lengua de la otra orilla — "el gran pez". No es catalán, aunque rima con lo que el mundo frío cuenta del Krampus. Alternativa con acento de fiordos: **el Llop Marí**.)*
 
-### La madre Grampus
+### El oso de la banquisa
 
-*Encuentro opcional — solo si el rescate va mal o la mesa pide acción.*
+*Encuentro opcional — el "monstruo que SÍ se mata" de la noche.*
 
-Usa la ficha del **Troll** (MM) re-tematizada: pelaje de quelpo, garras de ancla, aliento de ventisca. Cambios: no regenera por fuego sino **mientras el hielo la toca** (media inmersión); sus golpes hacen **frío** en vez de desgarrar; regla de casa — **si los cachorros están a salvo fuera del agua, la madre no pelea: solo se queja**.
+En la última pesca, la mesa puede cruzarse con un **oso polar viejo** que trabaja la misma banquisa, tras las mismas focas. Usa la ficha del **Oso Polar** del Monster Manual tal cual (nadar, agarrar, mordiscos de escarcha). A diferencia de la Bestia, **el oso se mata** — y los Huillines lo agradecen con la regla de oro: *"al oso, la lanza; a ella, la canción — cada cosa con su trato"*. Para más presión: es una osa con dos jóvenes siguiéndola.
 
-> **Escala:** nivel 6–7 con 4–5 PJ: la madre sola es un encuentro fácil — correcto. Si la mesa quiere más: 1 criatura de tu elección se suma por cada 2 rondas de combate.
+> **Escala:** nivel 6–7 con 4–5 PJ: un oso solo es un encuentro fácil — correcto para el tono festivo. Dos osos (la madre y un joven) suben la temperatura sin romper la noche.
