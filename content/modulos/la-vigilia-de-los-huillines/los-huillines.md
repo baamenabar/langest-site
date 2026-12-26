@@ -50,6 +50,18 @@ La fe Huilline es breve, antigua y práctica:
 3. **El pesebre y la misa.** En la playa clavan una barca vieja bocabajo: es el **pesebre** — con el Niño **de madera** (la madera es el material de la otra orilla: un lujo aquí), la madre y el pastor al pie. La **misa primitiva** se canta en la iglesia de domos: dos himnos, la lectura de la **Carta Vieja** (páginas manchadas de sal que cruzaron el mundo, guardadas en cera), la respuesta del pueblo y el saludo de la paz — que entre Huillines es el frotado de hocicos. *"La paz sea contigo"* se dice con la nariz.
 4. **La nit de Nadal.** Así llaman a la Nochebuena, en la lengua de la otra orilla. Se parece a las fiestas de solsticio de los pueblos de la región — pero **cae unos días antes del equinoccio**. A nadie de Kebara le cabe en la cabeza, y a ellos tampoco se lo explican: "es la fecha de la otra orilla".
 
+## La Carta Vieja
+
+La reliquia mayor de la caleta — y su tristeza más dulce. **Es una carta**: la que el ovispo original escribió a su parroquia de la otra orilla después de llegar. Cuenta la travesía, los cuerpos nuevos, la Bestia, la regla y la promesa. Tres páginas dobladas en cera, guardadas en la gruta del pastor, leídas **una vez al año en la misa de la nit de Nadal "como si llegara"** — porque la puerta por la que habría viajado colapsó la noche del éxodo: la carta lleva siglos sin poder salir, y la sal la va comiendo. Cada año se lee lo que todavía se puede leer.
+
+Solo tres frases sobreviven enteras:
+
+1. *«…cruzamos nadando; el agua nos dio cuerpos para el agua…»*
+2. *«…no la maten: cántenle. Lo que se mata, vuelve; lo que se canta, sueña…»*
+3. *«…hermanos: el día que la puerta abra hacia adelante, esta carta llegará sola. Canten. Canten siempre…»*
+
+*(La tercera es la que el tercer verso canta de memoria. La promesa de la carta es la semilla del fin de campaña — [Apéndice DM](/modulos/la-vigilia-de-los-huillines/apendice-dm/).)*
+
 ## Cómo reciben a los forasteros
 
 - Con el **arco del saludo del pez**: para invitar a alguien —a la casa, a la mesa, a la conversación— un Huilline traza con la pata **un arco en el suelo**; el invitado lo completa con el arco opuesto y entre los dos queda un pez — el ichthys de la travesía, convertido en etiqueta. Quien lo complete —por fe, instinto o buena suerte— es recibido "de los nuestros" esa noche.

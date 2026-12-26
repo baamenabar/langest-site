@@ -37,7 +37,7 @@ El módulo se compone de piezas independientes: tómalo completo o toma solo lo 
 
 1. **El lugar.** Petarskala vive en cualquier costa de fiordos fríos con halflings cazadores de mamuts cerca (de ahí la lana). Otra geografía: cambia el mamut por la bestia lanuda local.
 2. **La Bestia.** El Grampus es el "guardián salvaje" de tu región: un ser antiguo que la comunidad **no puede matar** (se dobla) y sí puede adormecer. Sustitúyelo por tu criatura local sin tocar la mecánica.
-3. **El prófugo.** Guifré es "el hijo que se fue con el enemigo". Su año terrible y su villanía se enchufan al villano de TU campaña. *(En [La Amenaza de la Medusa](/modulos/amenaza-de-la-medusa/) es el Chamán de las Tormas de La Víbora de Hielo — ver el cable en [Personajes](/modulos/la-vigilia-de-los-huillines/personajes/).)*
+3. **El prófugo.** Guifré es "el hijo que sirve al enemigo y vuelve cada Navidad a casa": lealtad intacta y añoranza conviven en él. Su villanía se enchufa al villano de TU campaña. *(En [La Amenaza de la Medusa](/modulos/amenaza-de-la-medusa/) es el Chamán de las Tormas de La Víbora de Hielo, en servicio activo — ver el cable en [Personajes](/modulos/la-vigilia-de-los-huillines/personajes/).)*
 4. **El sello.** El villancico sella lo que tu campaña necesite que siga dormido: una puerta, un demonio, un antiguo. La mecánica (Notas de Progreso/Peligro cantadas) no cambia.
 5. **La fe.** Los Huillines celebran Navidad tal cual, en la fecha de su mundo perdido. La cosmología profunda (qué hay bajo la caleta) es el Apéndice DM — optativa.
 

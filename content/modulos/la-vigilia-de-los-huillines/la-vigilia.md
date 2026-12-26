@@ -19,12 +19,12 @@ tags: [huillines, plan-de-sesion, one-shot, navidad]
 |---|---|---|
 | I | La bienvenida fría y la tibia | ~45 min |
 | II | Los cachorros *(encuentro intermedio)* | ~45 min |
-| III | El regalo que canta | ~20 min |
+| III | El regalo que canta y los juegos de la tarde | ~45 min |
 | IV | La misa primitiva | ~25 min |
 | V | El villancico y el desenlace | ~75 min |
 | Cierre | Los regalos | ~15 min |
 
-*Con pausas y roleo libre, cuenta 4 horas. Variante noche doble: cortar justo después del apagón de luces del Acto III — ver al final.*
+*Con pausas y roleo libre, cuenta entre 4 y 4½ horas. Variante noche doble: cortar justo después del apagón de luces del Acto III — ver al final.*
 
 ---
 
@@ -46,17 +46,25 @@ Al anochecer, gritos en la **marisquera inundada**: **dos cachorros de Grampus**
 - **Si va mal (combate ligero):** la madre golpea el hielo — usa el bloque de [La madre Grampus](/modulos/la-vigilia-de-los-huillines/petarskala/). No persigue a los héroes al mar abierto: pelea **para llegar a sus crías**. Termina cuando las crías salen, punto.
 - **Recompensa social:** la caleta entera lo ve. Kaja no sonríe pero entrega lana "para el muñeco de nieve y su familia". Y la madre, al llevarse a sus cachorros, **los mira a cada uno un segundo** — y a Guifré dos. *(Siembra del clímax: la Bestia no es el monstruo de la noche; es una vecina estresada.)*
 
-## Acto III — El regalo que canta (~20 min)
+## Acto III — El regalo que canta y los juegos de la tarde (~45 min)
 
-De vuelta, el pueblo prepara el canasto de la Vigilia y los héroes ayudan — **2–3 mini-escenas a elección de la mesa** (cada una es roleo puro con un toque mecánico y suma **+1 a la tirada grupal de la noche**):
+La tarde antes de la ceremonia: la caleta entera está de puertas afuera, preparando el canasto de la Vigilia — y a los invitados de honor **los ponen a jugar**. Tres juegos de los ancianos, cada uno un skill-encounter corto con resultados que se recuerdan más que los premios. La mesa elige cuáles jugar; **cada participación suma +1 a la tirada grupal de la noche**, gane o pierda:
 
-- **La lana:** rematar los chalecos de regalo — el regalo de chaleco es una adopción *(recompensa — ver el cierre)*. Roleo natural para **el ovejero de la mesa** — en la del León, Nygel, que entiende la lana mejor que nadie en estos fiordos.
-- **El pesebre:** tallar la figura del pescador de este año — y el encargo tiene intención: a **el PJ hecho de otra madera** (constructo, muerto-vivo, forastero raro) le dan **madera y navaja**. Nadie en la caleta puede labrar la piedra — Dios las labra — pero la madera es material de manos ajenas. El pueblo quiere ver qué hace el hecho-de-piedra cuando le dan madera.
-- **El ensayo:** las respuestas de la misa con Nicolau — escena entera para el PJ sacerdotal/devoto de la mesa.
-- **El trineo:** arrear los corderos prestados para el pesebre — para **el PJ de bestias**: esta vez los animales no se espantan; se dejan llevar, y eso también es un tipo de fuerza.
-- **La campana:** pulir y colgar la campana nueva del pesebre, con el cachorro de capataz. *(Y sí: la campana nueva era para el metal de la punta. El cachorro no lo sabe.)*
+**La lana** *(conteo del vellón)* — separar y emparejar lana de mamut por hebra: **Sabiduría (Supervivencia) o herramientas de tejedor CD 12** — el ovejero de la mesa *(en la del León: Nygel)* tira con ventaja.
+- *Éxito:* el chaleco que sale de esa madeja le queda al PJ **a medida** — y Kaja dice "no está mal", que en su idioma es un soneto.
+- *Falla:* el tinte se volcó: las manos del PJ salen **azules** por toda la noche. Los Huillines lo consuelan al instante: *"azul de travesía — se lleva con orgullo"*. (+1 igual: el intento vale.)
 
-Después, Guifré —torpe y generoso— reparte sus regalos casa por casa, **imitando el circuito de Nicolau sin tener su oficio: los suyos nacen de la culpa, no del amor**. Y le entrega a Nicolau la caja que le tiembla en las manos. Adentro, entre el azúcar y el acordeón: **su trofeo maldito** *(con cable Medusa: **la Punta del Cazador**, la cabeza de arpón rúnico de La Víbora de Hielo que casi atravesó a Löwe en forma de dragón; sin cable: "el metal más fino que he visto — para fundirlo y hacer la campana nueva")*. La pieza **zumba junto al agua** — un tono bajo, de campana sumergida. Guifré no sabe lo que trae.
+**La piedra que espera** — el juego de los ancianos: en una bandeja, doce piedras encontradas; un muro de la iglesia lleva **cuarenta años con un hueco vacío**. Adivinar —tocando, mirando, escuchando al muro— **cuál es la piedra que espera ese hueco**: Percepción o Investigación CD 13. *(Los Huillines dicen que no es adivinar: es saludar.)*
+- *Éxito:* la piedra entra como si la hubieran cortado a medida — y el muro **suspira**. Los viejos juran que es la piedra, no la imaginación. La piedra queda puesta, con el nombre del PJ escrito en musgo en su base: honor local permanente.
+- *Falla:* la piedra elegida claramente no encaja — y los Huillines hacen su chiste de siempre: **la dejan puesta igual, "de visita"**, con una cintita. El muro la descarta al día siguiente; nadie se ofende; +1 igual.
+
+**La regata de toboganes** — tres toboganes, tres checkpoints: la **Curva del Hueso** (Dex/Acr. CD 12), el **Charco Sal** (Per. CD 11 — ver la nieve fundida y avisar al que va atrás) y el **Salto del Calamar** (Fue/Ath. CD 12 — empujar al compañero; sí: el reglamento local permite empujarse entre equipos).
+- *Éxitos:* quien más checkpoints gane se lleva **el trineo de carrera** — utilísimo en el hielo de la próxima etapa *(en El Rastro Helado: 1 Punto de Progreso gratis en la primera etapa nevada)*.
+- *Falla:* aterrizaje en las redes secas — y el público **canta la caída**: la canción de la caída, con nombre y apellido del caído. Sin daño; con legado.
+
+Y los que prefieran ayudar a jugar: **la cocina del Crismón** (cortar galletas con los moldes — Dex; la falla famosa: galletas con forma de "algo", que los niños bautizan al momento), **el ensayo con Nicolau** (escena entera para el PJ devoto) y **la campana nueva** (pulir y colgar, con el cachorro de capataz — y sí: la campana nueva era para el metal de la punta; el cachorro no lo sabe). Y la **figura del pescador**: a **el PJ hecho de otra madera** (constructo, muerto-vivo, forastero raro) le entregan **madera y navaja** — nadie en la caleta puede labrar la piedra, pero la madera es material de manos ajenas; el pueblo quiere ver qué hace el hecho-de-piedra cuando le dan madera.
+
+Después, Guifré —torpe y generoso— reparte sus regalos casa por casa, **imitando el circuito de Nicolau sin tener su oficio: los suyos nacen de la culpa, no del amor**. Y le entrega a Nicolau la caja que le tiembla en las manos. Adentro, entre el azúcar y el acordeón: **su trofeo maldito** *(con cable Medusa: **la Punta del Cazador**, la cabeza de arpón rúnico de La Víbora de Hielo que casi atravesó a Löwe en forma de dragón — **no la robó: se la encargaron desde la flota** como "un metal digno para la campana de tu iglesia", y él no preguntó de qué está templada; sin cable: "el metal más fino que he visto — para fundirlo y hacer la campana nueva")*. La pieza **zumba junto al agua** — un tono bajo, de campana sumergida. Guifré no sabe del todo lo que trae.
 
 Y cuando la caleta entera se reúne para la ceremonia, las **luces del puerto se apagan una a una**, de afuera hacia adentro, como dedos que cierran una mano. La noche empieza mal.
 
@@ -89,7 +97,7 @@ Y que nadie espere la confesión: **Guifré no canta arrepentido — porque no l
 
 **Desenlace duro — no se completa:** la sombra pasa de largo, inquieta, **llevándose el zumbido** *(el trofeo se lo lleva al mar si nadie lo devolvió)*. Mal año para la caleta — redes rotas, tormentas — y el tercer verso queda pendiente, con la promesa del próximo año.
 
-> **Nota DM — carta abierta, sin mecánica:** si una noche el canto no alcanzara, el pago viejo de la Bestia sigue siendo el de siempre — una vida. Guifré, el único que conoce el precio real, sería el candidato natural al gesto final *(la redención completa, dicha sin decirlo)*. Cuándo, cómo y si alguna vez: **por refinar — queda abierto.**
+> **Nota DM — carta abierta, sin mecánica:** si una noche el canto no alcanzara, el pago viejo de la Bestia sigue siendo el de siempre — una vida. Quién pagaría, quién lo ofrecería y cómo reaccionaría la caleta: **por refinar — queda abierto.**
 
 ## Cierre — Los regalos (~15 min)
 
@@ -98,8 +106,8 @@ Al alba, la caleta reparte:
 - **Los chalecos** tejidos durante la sesión — cada uno con el ichthys en el pecho y el nombre del PJ en el cuello, en la lengua vieja. *(Mecánico: protección contra el frío no-mágico; en El Rastro Helado, resta 1 Punto de Peligro por etapa congelada.)*
 - **Las galletas del Crismón** para el viaje (6 unidades: curan 2d4+2; "saben a pan de otro mar").
 - **La Bendición del Pastor:** Nicolau bendice a cada PJ con el báculo — una vez por sesión, cada PJ puede volver a tirar un dado. *"Para lo que se viene."*
-- **El regalo del prófugo** *(ranura de campaña; con cable Medusa)*: Guifré entrega **cartas y mapas** que saqué del enemigo — posiciones, rutas de patrulla, y una orden repetida que adelanta el siguiente arco de tu campaña.
-- Y el cachorro le regala a su PJ favorito un palito. Es su remo. Están los dos muy orgullosos.
+- **La despedida del prófugo** *(cable Medusa)*: nadie la anuncia. Al alba, el bote de Guifré ya no está — **se fue en secreto, "a completar su trabajo"**, despidiéndose solo de Nicolau. El pueblo lo despide como a uno que vuelve enmendado. La mesa —si el dial va encendido— es la única que sabe que no cambió de bandera: solo de ánimo. Lo que la mesa sí puede llevarse de esta noche es **el estudio del metal**: la Punta no está forjada — está **afinada**, templada contra una puerta. Alguien, en algún lugar del sur, está buscando puertas con diapasas. *(La técnica — no mapas, no traiciones — es la recompensa de campaña de la noche.)*
+- Y el cachorro le regala a su PJ favorito **la piedra**: un cantito redondo y gris, elegido —no labrado— entre miles de la playa, porque era el más bello. Es el regalo más Huilline que existe. Están los dos muy orgullosos.
 
 ## Variante noche doble
 
