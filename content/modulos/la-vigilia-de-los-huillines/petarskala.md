@@ -44,6 +44,6 @@ La **Bestia de la Vigilia**: enorme, de la viejaagua, garras de ancla, pelaje de
 
 *Encuentro opcional — el "monstruo que SÍ se mata" de la noche.*
 
-En la última pesca, la mesa puede cruzarse con un **oso polar viejo** que trabaja la misma banquisa, tras las mismas focas. Usa la ficha del **Oso Polar** del Monster Manual tal cual (nadar, agarrar, mordiscos de escarcha). A diferencia de la Bestia, **el oso se mata** — y los Huillines lo agradecen con la regla de oro: *"al oso, la lanza; a ella, la canción — cada cosa con su trato"*. Para más presión: es una osa con dos jóvenes siguiéndola.
+En la última pesca, la mesa puede cruzarse con un **oso polar viejo** que trabaja la misma banquisa, tras las mismas focas. Usa la ficha del **Oso Polar** del Monster Manual tal cual (nadar, agarrar, mordiscos de escarcha). A diferencia de la Bestia, **el oso se mata** — y los Huillines lo agradecen con la regla de oro: *"al oso, la lanza; a ella, la canción — a cada uno su porción"*. Para más presión: es una osa con dos jóvenes siguiéndola.
 
 > **Escala:** nivel 6–7 con 4–5 PJ: un oso solo es un encuentro fácil — correcto para el tono festivo. Dos osos (la madre y un joven) suben la temperatura sin romper la noche.
