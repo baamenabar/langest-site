@@ -26,6 +26,7 @@ Una ensenada abrigada entre fiordos fríos. **Poca madera en esta región**: la 
 8. **La gruta del pastor** — la gruta de Nicolau: la alacena del báculo, la urna de cera con la **Carta Vieja**, y camas para visitantes de honor.
 9. **El horno de la Vigilia** — de piedra, por supuesto: donde se hornea el pan de la travesía, las hostias y las galletas del Crismón.
 10. **El puerto** — la boca de la caleta, donde el hielo se abre al fiord: por aquí entra la Bestia.
+11. **La boca del río** — el único río de la isla desemboca en la caleta por el este: la carretera del salmón. Con el invierno entrante, el cauce se cierra de escarcha de arriba hacia abajo — y la última subida se pesca en la boca, esa noche.
 
 *(Colocación: pégala en cualquier archipiélago frío de tu mundo. En la campaña La Amenaza de la Medusa está en la **Illa del Crani Enganyós**, entre los fiordos halfling — ver [Apéndice DM](/modulos/la-vigilia-de-los-huillines/apendice-dm/) para lo que hay debajo.)*
 
@@ -36,14 +37,14 @@ La **Bestia de la Vigilia**: enorme, de la viejaagua, garras de ancla, pelaje de
 - **No se puede matar: vuelve desde los sueños.** La mataron una vez — la primera generación — y volvió, salida de sus sueños. (Es la raíz de la doctrina y la escena que todas las abuelas cuentan igual.)
 - **El villancico lo duerme** un año por Vigilia completa — y de paso **dispersa la energía** que acumuló durante el invierno. La doctrina no es crueldad ni cariño: es **contención**. *(Mecánica en [La aventura](/modulos/la-vigilia-de-los-huillines/la-vigilia/).)*
 - **Despierto, es formidable** — por eso la regla de oro: nadie pelea con la Bestia.
-- **Este fin de invierno está frenético** — más de lo que nadie recuerda: el hambre de la temporada (pasos congelados, salmones parados, focas refugiadas en mar abierto huyendo de osos, nutrias y cazadores) y **el frío que crece desde los Dedos Gelados más que nunca**. *(Causa según tu campaña: en el Apéndice DM; en una campaña sin cosmología de puertas, basta "un invierno raro" o "algo nuevo huele mal en el mar".)*
+- **Este invierno entrante está frenético** — más de lo que nadie recuerda: la última subida del salmón es SU banquete también (lo sabe: por eso ronda la boca), y **el frío que crece desde los Dedos Gelados crece más que nunca**. *(Causa según tu campaña: en el Apéndice DM; en una campaña sin cosmología de puertas, basta "un invierno raro" o "algo nuevo huele mal en el mar".)*
 
 *(Grampus: palabra vieja de mar de la lengua de la otra orilla — "el gran pez". No es catalán, aunque rima con lo que el mundo frío cuenta del Krampus. Alternativa con acento de fiordos: **el Llop Marí**.)*
 
-### El oso de la banquisa
+### El Viejo de la boca
 
 *Encuentro opcional — el "monstruo que SÍ se mata" de la noche.*
 
-En la última pesca, la mesa puede cruzarse con un **oso polar viejo** que trabaja la misma banquisa, tras las mismas focas. Usa la ficha del **Oso Polar** del Monster Manual tal cual (nadar, agarrar, mordiscos de escarcha). A diferencia de la Bestia, **el oso se mata** — y los Huillines lo agradecen con la regla de oro: *"al oso, la lanza; a ella, la canción — a cada uno su porción"*. Para más presión: es una osa con dos jóvenes siguiéndola.
+En la última subida del salmón, la mesa puede cruzarse en la boca del río con **el Viejo de la banquisa**: un oso polar anciano y cicatrizado que pesca esa subida desde antes de que los héroes nacieran. Usa la ficha del **Oso Polar** del Monster Manual **subida: +40 PV y +2 a golpe y daño** — a nivel 6–7, la mesa lo siente de verdad. A diferencia de la Bestia, **el oso se mata** — y los Huillines lo agradecen con la regla de oro: *"al oso, la lanza; a ella, la canción — a cada uno su porción"*. Para más presión: dos jóvenes osos pescando a sus espaldas.
 
-> **Escala:** nivel 6–7 con 4–5 PJ: un oso solo es un encuentro fácil — correcto para el tono festivo. Dos osos (la madre y un joven) suben la temperatura sin romper la noche.
+> **Escala:** nivel 6–7 con 4–5 PJ: el Viejo solo es un encuentro justo y memorable — correcto para el tono festivo. Con los dos jóvenes sube a serio sin romper la noche.

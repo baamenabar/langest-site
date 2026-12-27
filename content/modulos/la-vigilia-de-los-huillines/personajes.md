@@ -15,6 +15,8 @@ Viejo, ancho, barba blanca teñida de humo, y el **chaleco rojo con corderos bla
 
 Lleva el **báculo episcopal del ovispo original**: un bastón de pastor con la cabeza de madera oscura — un pez que muerde su propia cola — gastado por diecisiete siglos de manos. Es la reliquia mayor de la caleta y no sale de su alcoba… salvo para la misa.
 
+**Su frase** — la repite en cada caleta, y el pueblo la sabe de memoria: *«La prudencia es nuestra; la providencia es de Dios.»* Es la que dice cuando alguien quiere darle a la Bestia lo que no le toca.
+
 - **Quiere:** que la noche salga redonda; que su muchacho vuelva a casa de verdad.
 - **Su escena clave:** recibe a Guifré con los brazos abiertos mientras el resto del pueblo lo recibe con hombro frío. Ese contraste ES la tesis de la noche.
 - **Voz:** lenta, cálida, con chispa de pastor que ha oído todas las excusas del mar.
