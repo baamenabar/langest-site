@@ -31,6 +31,7 @@ El módulo se compone de piezas independientes: tómalo completo o toma solo lo 
 | [El lugar: Petarskala y el Grampus](/modulos/la-vigilia-de-los-huillines/petarskala/) | La caleta, sus sitios, la Bestia y su hambre | ✅ Sí |
 | [Bestiario: el Viejo de la boca](/modulos/la-vigilia-de-los-huillines/bestiario/) *(se imprime directa)* | Fichas del oso que SÍ se mata — el Viejo, los jóvenes, la regla del dragón | ✅ Sí |
 | [El Villancico del Paso](/modulos/la-vigilia-de-los-huillines/el-villancico/) *(se imprime directa)* | La hoja para cantar en la mesa — lo legible de la Carta Vieja, en verso | ✅ Sí |
+| [El Villancico: notas DM](/modulos/la-vigilia-de-los-huillines/el-villancico-dm/) *(se imprime directa)* | Cómo se canta en la mesa y su mecánica *(solo DM)* | ✅ Sí |
 | [Personajes](/modulos/la-vigilia-de-los-huillines/personajes/) | Nicolau, Guifré y el elenco, con ranuras de campaña | ✅ Sí (Guifré tiene variantes) |
 | [La aventura: la nit de Nadal](/modulos/la-vigilia-de-los-huillines/la-vigilia/) | La sesión completa en cinco actos, el villancico como desafío, los finales | ⚠️ Núcleo agnóstico + cable opcional |
 | [Apéndice DM: las puertas](/modulos/la-vigilia-de-los-huillines/apendice-dm/) | La cosmología secreta del sello *(solo DM)* | ⚠️ Opcional |
