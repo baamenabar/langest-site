@@ -16,6 +16,13 @@ Investiga la creciente amenaza sobrenatural de la misteriosa entidad conocida co
 **Lugares clave:** Puerto Mono, Krit, Isla Calavera
 **Facciones mayores:** Orden de la Llama Plateada, Fuerzas del Rey Gorila, Agentes de la Medusa
 
+### [La Vigilia de los Huillines](/modulos/la-vigilia-de-los-huillines/)
+Un **one-shot navideño modular**: la caleta de los Huillines —nutrias pescadoras cristianas llegadas de "la otra orilla"— celebra la Vigilia que mantiene dormida a la Bestia, mientras el prófugo de la casa vuelve cargado de regalos… y de un problema que no sabe que trae.
+
+**Temas:** Festivo y comunitario, El prófugo que vuelve, Fe que funciona, Sellos y villancicos
+**Lugares clave:** Petarskala, la red de caletas Huillines
+**Componentes:** [El pueblo](/modulos/la-vigilia-de-los-huillines/los-huillines/) · [El lugar y la Bestia](/modulos/la-vigilia-de-los-huillines/petarskala/) · [Personajes](/modulos/la-vigilia-de-los-huillines/personajes/) · [La aventura](/modulos/la-vigilia-de-los-huillines/la-vigilia/) · [Apéndice DM](/modulos/la-vigilia-de-los-huillines/apendice-dm/)
+
 ### [La Academia de Música](/modulos/music-school-in-peltosilta/)
 Una historia de ambición artística, crimen organizado y extremismo religioso. Ayuda al famoso bardo enano Hengric Laccon a lidiar con las consecuencias de su academia de música incendiada y la peligrosa deuda que contrajo con la mafia Tzukay.
 

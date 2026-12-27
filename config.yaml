@@ -6,8 +6,8 @@ taxonomies:
   tag: tags
   location: locations
   faction: factions
-  modulo: modulos
-  campaign: campaigns
+  # NO definir taxonomías `modulos` ni `campaigns`: chocan con las secciones del
+  # mismo nombre y dejan vacías las páginas /modulos/<x>/ y /campaigns/<x>/.
 title: Langest Universe
 copyright: B. Agustín Amenabar L.
 
