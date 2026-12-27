@@ -5,6 +5,7 @@ date: "2026-12-27"
 modulo: la-vigilia-de-los-huillines
 categories: [aventura]
 tags: [huillines, bestiario, osos, petarskala]
+layout: imprimir
 ---
 
 *Los tres trabajan la misma subida de salmón. El Viejo la pesca desde antes de que los héroes nacieran; los jóvenes lo siguen y aprenden — y roban donde pueden. Al oso se lo pelea o se lo ahuyenta; a la Bestia, nunca: **el oso tiene sentido de la conservación; el demonio, no.***

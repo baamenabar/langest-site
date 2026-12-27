@@ -54,13 +54,13 @@ La fe Huilline es breve, antigua y práctica:
 
 La reliquia mayor de la caleta — y su tristeza más dulce. **Es una carta**: la que el ovispo original escribió a su parroquia de la otra orilla después de llegar. Cuenta la travesía, los cuerpos nuevos, la Bestia, la regla y la promesa. Tres páginas dobladas en cera, guardadas en la gruta del pastor, leídas **una vez al año en la misa de la nit de Nadal "como si llegara"** — porque la puerta por la que habría viajado colapsó la noche del éxodo: la carta lleva siglos sin poder salir, y la sal la va comiendo. Cada año se lee lo que todavía se puede leer.
 
-Solo tres frases sobreviven enteras:
+Solo tres frases sobreviven enteras — y aquí está la elegancia: **el ovispo escribió la carta en verso**, para que sobreviviera de memoria aunque la cera no. Las tres frases legibles **son los tres versos del Villancico del Paso**. La carta no se lee: **se canta** — y por eso sobrevivió.
 
-1. *«…cruzamos nadando; el agua nos dio cuerpos para el agua…»*
-2. *«…no la maten: cántenle. Lo que se mata, vuelve; lo que se canta, sueña…»*
-3. *«…hermanos: el día que la puerta abra hacia adelante, esta carta llegará sola. Canten. Canten siempre…»*
+1. *«…cruzamos nadando; el agua nos dio cuerpos para el agua…»* — **primer verso** (el Muelle)
+2. *«…no la maten: cántenle. Lo que se mata, vuelve; lo que se canta, sueña…»* — **segundo verso** (el Pesebre)
+3. *«…hermanos: el día que la puerta abra hacia adelante, esta carta llegará sola. Canten. Canten siempre…»* — **tercer verso** (la Atalaya; solo lo canta completo el ovispo)
 
-*(La tercera es la que el tercer verso canta de memoria. La promesa de la carta es la semilla del fin de campaña — [Apéndice DM](/modulos/la-vigilia-de-los-huillines/apendice-dm/).)*
+*(La promesa de la carta es la semilla del fin de campaña — [Apéndice DM](/modulos/la-vigilia-de-los-huillines/apendice-dm/). La hoja para cantar en la mesa, lista para imprimir: [El Villancico del Paso](/modulos/la-vigilia-de-los-huillines/el-villancico/).)*
 
 ## Cómo reciben a los forasteros
 
