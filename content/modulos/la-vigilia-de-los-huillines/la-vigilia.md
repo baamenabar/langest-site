@@ -73,6 +73,23 @@ La tarde antes de la ceremonia: la caleta entera está de puertas afuera, prepar
 
 Y los que prefieran ayudar a jugar: **la cocina del Crismón** (cortar galletas con los moldes — Dex; la falla famosa: galletas con forma de "algo", que los niños bautizan al momento), **el ensayo con Nicolau** (escena entera para el PJ devoto) y **la campana nueva** (pulir y colgar, con el cachorro de capataz — y sí: la campana nueva era para el metal de la punta; el cachorro no lo sabe). Y la **figura del pescador**: a **el PJ hecho de otra madera** (constructo, muerto-vivo, forastero raro) le entregan **madera y navaja** — nadie en la caleta puede labrar la piedra, pero la madera es material de manos ajenas; el pueblo quiere ver qué hace el hecho-de-piedra cuando le dan madera.
 
+**El Cesto Común (d12).** Al cerrar la tarde, la caleta junta el canasto: cada hogar puso un regalo envuelto en cuero y cinta de musgo, y los invitados sacan **uno a ciegas por PJ** (los crías sacan primero — la regla es del pueblo).
+
+| d12 | Regalo |
+|---|---|
+| 1 | **Pez de ámbar** — linterna natural 1 hora |
+| 2 | **Bufanda de algas térmica** — inmunidad a la incomodidad del frío 24 h |
+| 3 | **Cuchara de hueso de la marea** — dice la hora de la marea siguiente |
+| 4 | **Piedra del chisme** — 1/día susurra un rumor verosímil de la caleta |
+| 5 | **Chaleco de vejiga natatoria** — flotas aunque no quieras |
+| 6 | **Bola de grasa de foca** — 1 uso: resbalas libre (efecto libertad de movimiento 1 min) |
+| 7 | **Té de Sorna** — cura 2d4+2 una vez; sabe a capas, y cada capa es de algo que la abuela superó |
+| 8 | **Arenque en escabeche imperial** — comida 1 semana; sabor discutible |
+| 9 | **Cuchillo de marfil de morsa** — herramienta y arpón de bolsillo |
+| 10 | **Boleto tallado** — "canjeable por un favor de una cría" *(es de Tintín; funciona)* |
+| 11 | **Campanilla de casco** — suena sola cuando algo se acerca en la niebla |
+| 12 | **El duplicado** — el paquete contiene *exactamente el mismo regalo que otro PJ*; la caleta obliga al trueque a mitad de la noche *(puro gag — y es tradición: el #12 existe siempre)* |
+
 Después, Guifré —torpe y generoso— reparte sus regalos casa por casa, **imitando el circuito de Nicolau sin tener su oficio: los suyos nacen de la culpa, no del amor**. Y le entrega a Nicolau la caja que le tiembla en las manos. Adentro, entre el azúcar y el acordeón: **su trofeo maldito** *(con cable Medusa: **la Punta del Cazador**, la cabeza de arpón rúnico de La Víbora de Hielo que casi atravesó a Löwe en forma de dragón — **no la robó: se la encargaron desde la flota** como "un metal digno para la campana de tu iglesia", y él no preguntó de qué está templada; sin cable: "el metal más fino que he visto — para fundirlo y hacer la campana nueva")*. La pieza **zumba junto al agua** — un tono bajo, de campana sumergida. Guifré no sabe del todo lo que trae.
 
 Y cuando la caleta entera se reúne para la ceremonia, las **luces del puerto se apagan una a una**, de afuera hacia adentro, como dedos que cierran una mano. La noche empieza mal.
