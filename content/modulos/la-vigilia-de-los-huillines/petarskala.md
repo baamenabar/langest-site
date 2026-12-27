@@ -46,8 +46,8 @@ La **Bestia de la Vigilia**: enorme, de la viejaagua, garras de ancla, pelaje de
 
 ### El Viejo de la boca
 
-*Encuentro opcional — el "monstruo que SÍ se mata" de la noche.*
+*Encuentro opcional — el "monstruo que SÍ se mata" de la noche. Fichas completas en el [Bestiario](/modulos/la-vigilia-de-los-huillines/bestiario/).*
 
-En la última subida del salmón, la mesa puede cruzarse en la boca del río con **el Viejo de la banquisa**: un oso polar anciano y cicatrizado que pesca esa subida desde antes de que los héroes nacieran. Usa la ficha del **Oso Polar** del Monster Manual **subida: +40 PV y +2 a golpe y daño** — a nivel 6–7, la mesa lo siente de verdad. A diferencia de la Bestia, **el oso se mata** — y los Huillines lo agradecen con la regla de oro: *"al oso, la lanza; a ella, la canción — a cada uno su porción"*. Para más presión: dos jóvenes osos pescando a sus espaldas.
+En la última subida del salmón, la mesa puede cruzarse en la boca del río con **el Viejo de la boca**: un oso polar anciano y cicatrizado que pesca esa subida desde antes de que los héroes nacieran — ficha lista en el [Bestiario](/modulos/la-vigilia-de-los-huillines/bestiario/), junto a los **dos jóvenes** que lo siguen y roban donde pueden. A diferencia de la Bestia, **el oso se mata** — y los Huillines lo agradecen con la regla de oro: *"al oso, la lanza; a ella, la canción — a cada uno su porción"*. Y al oso le queda un rastro de conciencia: **si Löwe suelta el dragón, huyen** — el demonio, jamás.
 
 > **Escala:** nivel 6–7 con 4–5 PJ: el Viejo solo es un encuentro justo y memorable — correcto para el tono festivo. Con los dos jóvenes sube a serio sin romper la noche.

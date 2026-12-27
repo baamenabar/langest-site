@@ -29,6 +29,7 @@ El módulo se compone de piezas independientes: tómalo completo o toma solo lo 
 |---|---|---|
 | [El pueblo: los Huillines](/modulos/la-vigilia-de-los-huillines/los-huillines/) | Cultura, fe y costumbres de una sociedad otterfolk cristiana | ✅ Sí |
 | [El lugar: Petarskala y el Grampus](/modulos/la-vigilia-de-los-huillines/petarskala/) | La caleta, sus sitios, la Bestia y su hambre | ✅ Sí |
+| [Bestiario: el Viejo de la boca](/modulos/la-vigilia-de-los-huillines/bestiario/) | Fichas del oso que SÍ se mata — el Viejo, los jóvenes, la regla del dragón | ✅ Sí |
 | [Personajes](/modulos/la-vigilia-de-los-huillines/personajes/) | Nicolau, Guifré y el elenco, con ranuras de campaña | ✅ Sí (Guifré tiene variantes) |
 | [La aventura: la nit de Nadal](/modulos/la-vigilia-de-los-huillines/la-vigilia/) | La sesión completa en cinco actos, el villancico como desafío, los finales | ⚠️ Núcleo agnóstico + cable opcional |
 | [Apéndice DM: las puertas](/modulos/la-vigilia-de-los-huillines/apendice-dm/) | La cosmología secreta del sello *(solo DM)* | ⚠️ Opcional |
@@ -49,6 +50,7 @@ Caleta de fiordos del norte, frío tardío, temporadad festiva del calendario Hu
 
 - [El pueblo: los Huillines](/modulos/la-vigilia-de-los-huillines/los-huillines/)
 - [El lugar: Petarskala y el Grampus](/modulos/la-vigilia-de-los-huillines/petarskala/)
+- [Bestiario: el Viejo de la boca](/modulos/la-vigilia-de-los-huillines/bestiario/)
 - [Personajes](/modulos/la-vigilia-de-los-huillines/personajes/)
 - [La aventura: la nit de Nadal](/modulos/la-vigilia-de-los-huillines/la-vigilia/)
 - [Apéndice DM: las puertas](/modulos/la-vigilia-de-los-huillines/apendice-dm/) *(solo DM)*
