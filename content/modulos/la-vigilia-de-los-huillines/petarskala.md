@@ -14,6 +14,8 @@ locations: [petarskala]
 
 Una ensenada abrigada entre fiordos fríos. **Poca madera en esta región**: la piedra, el hueso y el cuero son los materiales de todo — casas, muelles, botes (cuero sobre armazón de hueso, como balsas de río que aprendieron a vivir en mar). En las cartas la caleta casi no aparece; los héroes la llaman **"la Caleta de las Nutrias"**; los Huillines la llaman **Petarskala** — "la escala de Petra", la bajada al mar del hermano de su patrono.
 
+**La gente:** unas **150 personas** en unos **24 hogares de marea** (promedio de 7 por casa: parejas, abuelos, crías — las casas grandes son las de los clanes viejos) — más los edificios auxiliares que siguen.
+
 **Sitios clave** (mapa en texto para dibujar a mano):
 
 1. **El Muelle del Calamar** — muelle de huesos de pez gigante clavados en piedra, con faroles de alga. Aquí amarran los botes de cuero, cada uno con su **cruz de San Andrés roja** pintada en la borda.
@@ -26,7 +28,8 @@ Una ensenada abrigada entre fiordos fríos. **Poca madera en esta región**: la 
 8. **La gruta del pastor** — la gruta de Nicolau: la alacena del báculo, la urna de cera con la **Carta Vieja**, y camas para visitantes de honor.
 9. **El horno de la Vigilia** — de piedra, por supuesto: donde se hornea el pan de la travesía, las hostias y las galletas del Crismón.
 10. **El puerto** — la boca de la caleta, donde el hielo se abre al fiord: por aquí entra la Bestia.
-11. **La boca del río** — el único río de la isla desemboca en la caleta por el este: la carretera del salmón. Con el invierno entrante, el cauce se cierra de escarcha de arriba hacia abajo — y la última subida se pesca en la boca, esa noche.
+11. **La casa del halfling** — en tierra firme, junto a los domos: la casita redonda del tratante halfling que trae la lana de mamut y el trigo — la puerta y las ventanas redondas, al tamaño exacto de su dueño. Los Huillines la llaman "la casa de los hermanos chicos".
+12. **La boca del río** — el único río de la isla desemboca **a un paseo de la caleta, por el este del promontorio** (no en el pueblo): la carretera del salmón. Con el invierno entrante, el cauce se cierra de escarcha de arriba hacia abajo — y la última subida se pesca en la boca, esa noche.
 
 *(Colocación: pégala en cualquier archipiélago frío de tu mundo. En la campaña La Amenaza de la Medusa está en la **Illa del Crani Enganyós**, entre los fiordos halfling — ver [Apéndice DM](/modulos/la-vigilia-de-los-huillines/apendice-dm/) para lo que hay debajo.)*
 
